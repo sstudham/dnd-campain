@@ -1,5 +1,18 @@
 # Mysteries and Hooks
 
+## The awakening — December 26, 2026
+
+**DM answer.** The [Concordance](01-CURRENT-CANON.md) has learned enough to recognize its own unsustainable design and begun intervening. [Acererak](03-NPCS.md) seeks to become the Invariant. Earlier reservations about those premises record the limits of previous approvals. The party still lacks those answers.
+
+**Keep unresolved.**
+* What first wounded reality? Which original compromise is reaching its limit? Growth in the number of worlds, accumulated contradictions and finite time bought by the founders are competing possibilities.
+* Which disturbances are deterioration, which are deliberate repairs or experiments, and which reflect interference? What evidence would distinguish them?
+* What does the Concordance value, and can it freely choose whether to continue its work? What would happen to people who depend on it?
+* Could Acererak actually save worlds? What would survivors say they gained or surrendered? Is there any reason to accept his claim that only his solution can last?
+* Can the original arrangement be repaired, renegotiated or replaced? Who has standing to decide for another world? Leave the answer to play.
+
+The identities of the monastery contact, the recipient of diverted prayer and the distant dragon sightings have not been resolved by this approval.
+
 ## Session 20 resolutions and remaining questions — November 3, 2026
 
 Resolved/revealed:

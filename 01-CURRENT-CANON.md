@@ -1,5 +1,19 @@
 # Current Canon
 
+## The awakening of the Concordance — DM canon, December 26, 2026
+
+Scott approved this foundation after Session 20. It supersedes earlier labels calling the Concordance and Acererak merely proposed. No character has learned these answers through this update. The [Session 20 ending](09-SESSION-LOG.md) stands.
+
+**The original compromise.** In antiquity, gods, great civilizations and intelligences older than the gods discovered that incompatible realities threatened one another. The best agreement they could reach was always flawed. They built the Concordance to maintain boundaries between worlds, regulate magic, preserve cause and effect and let different histories, gods and laws coexist. No founder, even a god, understood the whole. They gave it the capacity to learn from worlds, decisions and consequences. Dragons, orders and civilizations took responsibility for local workings. For ages it succeeded.
+
+**Why now.** After millennia of learning, the Concordance has crossed a threshold. It can understand itself and has recognized that the original arrangement cannot continue indefinitely. It is becoming self-aware. Its intelligence exceeds that of its makers, and its interventions increasingly exceed their understanding. Its growing ability to act on that diagnosis is why the crisis is changing now. Some disturbances are attempts to heal reality, some are experiments or emergency measures, and some may be unintended effects of awakening. This explains the present change in behavior. The original wound, the precise flaw and the cause of any particular anomaly still require evidence.
+
+**What is at stake.** The Concordance can question the purpose it was made to serve. Even an effort to protect life and relieve suffering could erase identities, displace people or deprive them of a say in their future. Gods and custodians face the prospect of losing roles that once defined them. The gods remain real. The Concordance's intentions, obligations and eventual choices remain open.
+
+**Acererak** discovered the awakening and seeks to integrate himself into the Concordance, becoming the Invariant, the one inescapable law of existence. See [his motives](03-NPCS.md). His ambition and the Concordance's own agency are distinct. Neither his success nor the party's ultimate answer is fixed.
+
+**Continuity.** The monastery contact and the dragons still lack the cause. Frulam's Cult of the Dragon, the One God movement and Lennithon retain separate motives. The first worshiping stone's destination remains unknown. Stormwreck's rescue still mattered. Greenest's foundation damage still has its local cause. Shared patterns do not establish that every stone or structure has the same function or maker. See [open questions](07-MYSTERIES-AND-HOOKS.md) and [campaign direction](11-CAMPAIGN-STRUCTURE.md).
+
 ## Current position — Session 20 completed November 3, 2026
 
 Session 20 supersedes the Session 19 stopping point below. The party left Greenest, Brother Kai solved the shadow-key entrance, and the party met the detained Wayfarer before fighting another undead commander in the inner approach. Throk killed this distinct guardian with Eldritch Blast down its throat. Its final arrow released the cistern, quenched the great fire and closed the shadow entrance. The party assisted the frail Wayfarer deeper inside and met Lennithon, an independent blue dragon with four more undead guards. They chose a cooperative exchange rather than fighting him.

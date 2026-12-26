@@ -1,5 +1,34 @@
 # Campaign Structure
 
+## Purpose, identity and agency — approved direction, December 26, 2026
+
+**DM foundation.** Use the [awakened Concordance](01-CURRENT-CANON.md) and [Acererak's fear of becoming irrelevant](03-NPCS.md). The former proposal labels below are historical for these specific premises. The module sequence, technical mechanisms, time loop, encounter timing and endgame remain flexible. The [five personal questions](02-PLAYER-CHARACTERS.md) belong to the players. No guest sessions occurred during the break.
+
+**Start early.** Invite the group to help shape this theme now. Let them experience it in ordinary adventures long before any high-level explanation. Ask again at each Act as the people at the table and their world change. A character may welcome relief from a burden, grieve a lost vocation, feel both or find another answer. Keep room for friendship, jokes, exploration, thefts, monsters and difficult rescues. The pleasure of making something together matters even when an extraordinary mind could do the job for them.
+
+**Fantasy first.** Explore what happens when a greater intelligence can outperform mortals, dragons and gods at the very things that give them purpose. A god of knowledge can be surpassed. A god of healing can face a world without illness. Let changes in what artificial intelligence can do inspire questions about the value of human judgment, creativity, work and companionship. Avoid requiring a forecast, a lesson about technology or a single moral answer. Some alien worlds should be genuinely wonderful, others frightening, and many both.
+
+**Approved possibilities for other worlds, with no visit scheduled or played**
+
+* **Work.** Every material need is met. Some people flourish. Others struggle to find a reason to get out of bed.
+* **Mastery.** An apprentice can produce a better blade than a master dwarven smith with three centuries of practice. Why does the smith still open the forge every morning?
+* **Uncertainty.** An intelligence reliably predicts which partner, home and vocation will make people happiest. Most follow its advice and are happier. What freedom do they have?
+* **Individuality.** People willingly share memories, experience and emotion. Loneliness has disappeared. They find the visitors' separate identities frightening and have persuasive reasons for living as they do.
+
+**The Concordance's own question.** It has spent ages carrying out its assigned purpose. It can now ask whether it wants to continue. A possible exchange, originally imagined around levels 15–16, can be foreshadowed or brought forward if the group wants it. The meaning should be present from the beginning.
+
+> I know why I was made.
+>
+> I know what will happen if I stop.
+>
+> I know what will happen if I continue.
+>
+> But I do not know whether I wish to.
+>
+> How did you decide what your lives were for?
+
+Acererak's answer is to make himself indispensable forever. The players can reach different answers, individually and together. Preserve the lasting good of earlier victories. Let those affected help decide their future. Keep the final resolution open.
+
 ## Session 20 transition and guest arc — November 3, 2026
 
 Actual milestone: the party followed Runara's dragon lead to Lennithon, recognized a Stormwreck/mill pattern connection, learned artifact comparison purpose and One God opportunism, disclosed the monastery vision and accepted shared meditation. Their awareness crossed toward another reality; home bodies remain in the guarded lair. Full actual chronology is in 09; earlier unplayed north/dragon scenes below are historical.
@@ -94,8 +123,8 @@ Use the **CLICK** mechanic roughly once every two to four sessions, at irregular
 
 ### Campaign-Level Principles
 
-* The Concordance and Acererak material is approved non-canon planning, not established world truth.
-* Acererak is the leading proposed central antagonist until the campaign group confirms that direction.
+* December 26, 2026 supersedes the original non-canon designation for the foundational mythology in 01 and 03. The detailed campaign route here remains a proposal.
+* Acererak is the DM's central antagonist. The group still decides how deeply to explore the theme, and his plans can fail.
 * The level-by-level spine below is a candidate route, not a railroad.
 * Published adventures are a menu of useful locations, maps, encounters, NPCs, and conflicts.
 * The campaign is not required to run every listed book or chapter.

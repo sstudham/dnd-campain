@@ -1,6 +1,16 @@
 # Ideas Not Canon
 
-Everything in this file is campaign planning, not established world truth. Preserve player ownership of unresolved character mysteries and do not move answers into canon unless Scott explicitly approves them as canon.
+The drafts here are planning material. Follow the linked canon files for any ideas later adopted. Preserve player ownership of unresolved character mysteries and do not move answers into canon unless Scott explicitly approves them as canon.
+
+## Scope update — December 26, 2026
+
+The original draft below is preserved for context. Scott has since approved the [awakened Concordance](01-CURRENT-CANON.md), [Acererak's ambition to become the Invariant](03-NPCS.md) and [the thematic direction](11-CAMPAIGN-STRUCTURE.md). These supersede the old tentative labels for those points only. The detailed mechanisms, future signal, tomb construction, exact causes and endings below remain proposals unless separately established.
+
+### Possible consequences to explore
+
+* A war prevented by changing its origins. A civilization saved by moving it to a different reality. A world where death ends and the meaning of a life changes. Two nearly identical worlds merged at the cost of distinct identities.
+* Two families remember equally real histories, and a repair is quietly erasing one. A different Glittervein where the crew survived and Floyd GoldSeeker died. A family that remembers loving Pat-Benatar unconditionally. None of these examples changes home history.
+* The ancient compromise may have distributed burdens unfairly or left worlds out. Some people might willingly defend Acererak because his methods saved them. Whether they exist, how many and what happened remain open.
 
 ## Possible Campaign Premise — The Concordance
 
@@ -14,7 +24,7 @@ Everything in this file is campaign planning, not established world truth. Prese
 * The original cause of the wound remains unknown.
 * Acererak did not necessarily create the wound.
 * Acererak may have discovered the damaged system, learned to exploit it, and begun accelerating its drift toward a future in which he becomes the single constant shared by all realities.
-* Acererak is the leading proposed central antagonist, not established canon, until the campaign group accepts that direction.
+* The December 26 approval establishes Acererak as the DM's central antagonist. The particular schemes in this early outline remain proposals.
 
 ### Concordance Terminology
 

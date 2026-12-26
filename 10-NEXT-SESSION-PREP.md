@@ -1,5 +1,11 @@
 # Next Session Prep
 
+## Return from the break — December 26, 2026
+
+Scott confirms no guest adventure was played. The November handoff below remains unused preparation. All five crossed the threshold in Session 20. No destination, wizard contact, home-world interval, recovery, reward, level gain or return is established. The scale and form of the vision remain undecided.
+
+Invite player input on [purpose, identity and agency](11-CAMPAIGN-STRUCTURE.md) early, before committing to the next arc. Ask how much of that theme they want and which personal questions interest them. Keep the DM explanation and antagonist private. No player agreement has yet been reported. The table need not reconstruct the Session 19 name confusion or remember every unfinished Greenest lead to participate. Preserve the actual unresolved state.
+
 ## After Session 20 — guest-adventure handoff, November 3, 2026
 
 Current actual ending supersedes all older starts below: all five PCs voluntarily meditated with human-form Lennithon and the frail Wayfarer. Their awareness crossed toward another reality; bodies and home equipment remain seated in the deeper lair. Four guards watch by Lennithon's protective promise. Wizard contact and destination are unknown. [Actual log](09-SESSION-LOG.md); [live art/dialogue](output/session20/README.md).

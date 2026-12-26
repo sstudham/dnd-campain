@@ -1,5 +1,13 @@
 # NPCs
 
+## Acererak and the awakened Concordance — DM only, December 26, 2026
+
+Acererak is the central antagonist of the approved [Concordance mythology](01-CURRENT-CANON.md). Among the first independent beings to recognize its awakening, he faces a mind that could make his hard-won intelligence, magic and immortality irrelevant. The prospect terrifies him. He cannot bear to be unnecessary.
+
+He believes the old arrangement is unsustainable and sees a route to survival through one stable reality. He has found a way to begin integrating himself into the Concordance so he can influence its decisions. His ambition is to become the Invariant, inseparable from existence itself. No viable future could exclude or defeat him. Reality would become his dungeon.
+
+His diagnosis deserves serious consideration. Whether his remedy works, who might freely support him and what it would cost remain open. He does not direct every local enemy. His discovery does not establish that he made the original wound. No encounter, revelation to the party, completed takeover or specific time loop has occurred by this approval.
+
 ## Session 20 NPC outcomes — November 3, 2026
 
 * **Lennithon:** blue dragon encountered in his deeper lair, identified by name; no combat with the party. Four undead commander-like guards obey his gestures. An overhead shaft allows flight out; he is not physically trapped by the hallway. Offered hospitality and human-form conversation. He examined Brother Kai's crystal and viewed Throk's plate, seeking a stable reference/comparison and the party's firsthand accounts. They shared the monastery vision. He admitted dragons do not know what causes the disturbances, distinguished the distant wizard from the One God movement, and explained that movement's opportunism separately from Frulam's Cult of the Dragon. He recognized Pat-Benatar's custodian mark, without resolving her parentage. Joined meditation in human form; promised party ownership of possessions and guards' protection. No gold payment or unlimited healing was granted. His ultimate loyalties and the full undead-binding mechanism remain open.

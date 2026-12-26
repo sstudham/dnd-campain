@@ -1,5 +1,15 @@
 # Player Characters and Party Reference
 
+## Character questions for the awakened Concordance — December 26, 2026
+
+Scott approved these as recurring DM questions. Players own the answers and may redirect or decline them. These are not memories, beliefs, powers or resolved character arcs. Floyd GoldSeeker joined after the original monastery vision. All five joined the Session 20 meditation.
+
+* **Floyd GoldSeeker** — If everyone can be saved without your help, what becomes of the purpose you found in protecting people after Glittervein?
+* **Brother Kai** — If something possesses more wisdom than a lifetime of discipline could bring you, why keep seeking enlightenment?
+* **Pat-Benatar** — If an intelligence could explain your entire ancestry and tell you exactly who you are, would you want it to?
+* **Severed Whisper** — If every secret could be known and every treasure reproduced, what would still be worth discovering?
+* **Throk** — If someone else could guarantee lasting peace and prosperity for your people, what would being their protector mean to you?
+
 ## Session 20 discoveries and resources — November 3, 2026
 
 All five remain level 2. They began from Session 19's long rest, then fought the cave guardian; no further rest, automatic healing, numerical sheet refresh or level-up was established. Throk used Adrenaline Rush (2 temporary HP as played) and repeated Eldritch Blast, delivering the final throat-blast kill. Severed Whisper made rapier attacks and disengaged/repositioned; a 7-slashing-damage hit is explicit, but exact closing HP and attribution of all other damage require player records. Brother Kai and Pat-Benatar used breath weapons; Floyd GoldSeeker attempted Turn Undead twice without turning this guardian. Do not retroactively derive resource totals from confused action-economy discussion or promote the played breath/Sneak Attack ruling into a universal rule. Prior inspiration awards are not erased; no new expenditure/award is securely established.
