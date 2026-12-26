@@ -1,240 +1,240 @@
 1
-00:00:01,280 --> 00:00:03,917
+00:00:01,531 --> 00:00:03,687
 The last arrow missed every one of you.
 
 2
-00:00:05,062 --> 00:00:07,463
+00:00:03,709 --> 00:00:06,301
 It went straight through the open door.
 
 3
-00:00:08,108 --> 00:00:11,206
-That was how you got trapped in a dragon's lair.
+00:00:06,339 --> 00:00:09,753
+And that was how you got trapped in a dragon’s lair.
 
 4
-00:00:12,601 --> 00:00:17,444
+00:00:09,790 --> 00:00:14,534
 It began at a monastery. A wizard showed four of you other worlds in danger.
 
 5
-00:00:18,009 --> 00:00:20,695
+00:00:14,558 --> 00:00:16,735
 He had a question even he couldn't answer.
 
 6
-00:00:21,190 --> 00:00:22,999
+00:00:16,799 --> 00:00:18,818
 What was tearing them apart?
 
 7
-00:00:24,394 --> 00:00:28,565
+00:00:18,855 --> 00:00:22,700
 Then Floyd GoldSeeker joined you. On Stormwreck Isle, there were five.
 
 8
-00:00:29,110 --> 00:00:32,443
+00:00:22,718 --> 00:00:25,764
 At the old observatory, you killed a blue dragon.
 
 9
-00:00:33,028 --> 00:00:36,902
+00:00:25,782 --> 00:00:29,330
 Then you found another dragon trapped below, and set him free.
 
 10
-00:00:37,547 --> 00:00:40,038
+00:00:29,346 --> 00:00:31,718
 There was someone else you couldn't save.
 
 11
-00:00:40,484 --> 00:00:44,018
+00:00:31,748 --> 00:00:35,606
 Mek had died. Minn asked you to bring his brother home.
 
 12
-00:00:44,523 --> 00:00:47,620
+00:00:35,632 --> 00:00:38,929
 You carried him all the way back to Dragon's Rest.
 
 13
-00:00:48,465 --> 00:00:51,647
+00:00:38,946 --> 00:00:43,327
 Minn had just three words. “He came home.”
 
 14
-00:00:53,242 --> 00:00:56,617
+00:00:43,327 --> 00:00:46,113
 You left the island with a lead. Follow the dragons.
 
 15
-00:00:57,102 --> 00:01:01,703
+00:00:46,151 --> 00:00:50,437
 In Greenest, Brother Kai pulled a pink crystal from behind the mill wall.
 
 16
-00:01:02,168 --> 00:01:05,258
+00:00:50,475 --> 00:00:52,924
 The ground shook. Just as it had on the island.
 
 17
-00:01:05,853 --> 00:01:10,319
+00:00:52,958 --> 00:00:56,849
 The raid on the town had been a diversion. The mill was the prize.
 
 18
-00:01:10,914 --> 00:01:14,046
+00:00:56,862 --> 00:00:59,721
 You fought for that road. You killed their commander.
 
 19
-00:01:14,451 --> 00:01:16,614
+00:00:59,729 --> 00:01:01,936
 And then you had to kill him again.
 
 20
-00:01:17,709 --> 00:01:20,892
+00:01:01,963 --> 00:01:04,596
 The trail led north. Severed Whisper went ahead.
 
 21
-00:01:21,457 --> 00:01:24,317
+00:01:04,629 --> 00:01:07,138
 You carried the crystal and a metal plate.
 
 22
-00:01:24,932 --> 00:01:28,978
+00:01:07,152 --> 00:01:10,950
 Deep in the mountain, a fire burned beneath a tank of water.
 
 23
-00:01:29,673 --> 00:01:32,528
+00:01:10,977 --> 00:01:13,643
 There was a keyhole in the shadow on the wall.
 
 24
-00:01:33,023 --> 00:01:36,545
+00:01:13,662 --> 00:01:16,886
 Run a finger over the stone, and there was nothing there.
 
 25
-00:01:37,310 --> 00:01:40,418
+00:01:16,923 --> 00:01:20,067
 Brother Kai held an iron key up to the fire.
 
 26
-00:01:41,113 --> 00:01:44,773
-He turned it until the shadow of the key slipped into the lock.
+00:01:20,100 --> 00:01:23,767
+He turned it until the shadow of the key slips into the lock.
 
 27
-00:01:45,838 --> 00:01:49,344
+00:01:23,804 --> 00:01:27,172
 On the other side, a frail man warned you to turn back.
 
 28
-00:01:49,829 --> 00:01:53,251
+00:01:27,172 --> 00:01:30,529
 The Wayfarer said a dragon was keeping him prisoner.
 
 29
-00:01:53,896 --> 00:01:56,456
+00:01:30,543 --> 00:01:33,032
 Kai knelt beside him to meditate.
 
 30
-00:01:57,001 --> 00:02:00,056
+00:01:33,038 --> 00:01:35,332
 Then a dead soldier attacked Severed Whisper.
 
 31
-00:02:00,521 --> 00:02:03,893
+00:01:35,355 --> 00:01:38,334
 A different soldier. The same refusal to stay dead.
 
 32
-00:02:04,398 --> 00:02:07,728
+00:01:38,386 --> 00:01:41,427
 Throk sent a blast of magic straight down its throat.
 
 33
-00:02:08,223 --> 00:02:11,023
+00:01:41,451 --> 00:01:44,186
 It burned from the inside out. It fell.
 
 34
-00:02:12,088 --> 00:02:16,891
+00:01:44,227 --> 00:01:48,627
 Then the mark on its body flared. It rose just long enough to throw one arrow.
 
 35
-00:02:17,616 --> 00:02:20,202
+00:01:48,665 --> 00:01:50,827
 It hit the release on the water tank.
 
 36
-00:02:21,147 --> 00:02:23,791
+00:01:50,865 --> 00:01:53,108
 The fire went out. The shadow vanished.
 
 37
-00:02:24,576 --> 00:02:27,279
+00:01:53,145 --> 00:01:55,725
 Where the door had been, there was solid rock.
 
 38
-00:02:28,724 --> 00:02:33,014
+00:01:55,763 --> 00:01:59,651
 On the body you found a drawing of your plate and crystal. And orders.
 
 39
-00:02:33,539 --> 00:02:35,783
+00:01:59,687 --> 00:02:01,542
 Bring the bearers in alive.
 
 40
-00:02:36,828 --> 00:02:39,458
+00:02:01,594 --> 00:02:04,003
 You helped the Wayfarer down the passage.
 
 41
-00:02:40,003 --> 00:02:44,513
+00:02:04,031 --> 00:02:08,248
 At the far end were four more guards, and the dragon who commanded them.
 
 42
-00:02:45,198 --> 00:02:48,313
+00:02:08,285 --> 00:02:11,248
 Lennithon stopped one of them with a single claw.
 
 43
-00:02:49,058 --> 00:02:53,175
+00:02:11,275 --> 00:02:15,313
 You decided to talk. Severed Whisper curled up against the dragon.
 
 44
-00:02:54,180 --> 00:02:57,429
+00:02:15,344 --> 00:02:18,142
 Throk showed him the plate. Kai offered the crystal.
 
 45
-00:02:58,014 --> 00:03:02,603
+00:02:18,157 --> 00:02:22,677
 The plate belonged to the mill. Putting it back couldn't mend the broken channels.
 
 46
-00:03:03,168 --> 00:03:07,421
+00:02:22,710 --> 00:02:26,446
 The crystal held a memory of the last time the place worked properly.
 
 47
-00:03:08,266 --> 00:03:12,148
+00:02:26,483 --> 00:02:30,036
 The dragons could feel the damage, too. They didn't know the cause.
 
 48
-00:03:12,813 --> 00:03:17,257
+00:02:30,073 --> 00:02:34,262
 Lennithon said the people preaching one god were taking advantage of it.
 
 49
-00:03:17,852 --> 00:03:22,271
-They hadn't started it. And the Cult of the Dragon was a different enemy.
+00:02:34,282 --> 00:02:38,209
+They hadn't started it. But the Cult of the Dragon was a different enemy.
 
 50
-00:03:23,136 --> 00:03:27,848
+00:02:38,270 --> 00:02:41,914
 Then Lennithon recognized the mark on the scale Pat-Benatar carries.
 
 51
-00:03:28,424 --> 00:03:31,156
+00:02:41,925 --> 00:02:44,598
 It meant, “Those entrusted to keep watch.”
 
 52
-00:03:32,201 --> 00:03:35,542
+00:02:44,636 --> 00:02:47,734
 Her clan had a duty. What were they meant to guard?
 
 53
-00:03:36,437 --> 00:03:40,004
+00:02:47,768 --> 00:02:51,122
 When you told him about the wizard, the Wayfarer broke down.
 
 54
-00:03:40,499 --> 00:03:45,655
+00:02:51,122 --> 00:02:56,149
 He'd spent six months in silence, trying to make the kind of contact you'd already made.
 
 55
-00:03:46,250 --> 00:03:49,645
+00:02:56,200 --> 00:02:59,289
 So the five of you agreed to try again. Together.
 
 56
-00:03:50,550 --> 00:03:54,428
+00:02:59,318 --> 00:03:02,976
 The dragon took human form. The Wayfarer joined the circle.
 
 57
-00:03:55,033 --> 00:03:56,834
+00:03:02,998 --> 00:03:04,688
 Four guards stood watch.
 
 58
-00:03:57,629 --> 00:04:03,254
+00:03:04,726 --> 00:03:10,038
 The lines beneath the observatory came into focus, over the broken channels of the mill.
 
 59
-00:04:04,299 --> 00:04:06,722
+00:03:10,075 --> 00:03:12,575
 Your bodies are still in that cavern.
 
 60
-00:04:07,487 --> 00:04:09,850
+00:03:12,602 --> 00:03:15,483
 The five of you have crossed over.
 

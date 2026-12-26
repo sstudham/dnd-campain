@@ -1,4 +1,4 @@
-THE DAY THE WIZARD WAS AFRAID    /    SESSION 21    /    DM ONLY
+THE DAY THE WIZARD WAS AFRAID    /    SESSION 21    /    DM ONLY    /    NARRATOR A
 
 Unzip first. Keep the Show folder together. Print DM/Session21-Table.docx
 single-sided. Start Show/Start.html in Chrome on the player screen.
@@ -10,15 +10,15 @@ Space pauses or resumes. C toggles captions. X cuts to black. T returns
 to the title. For direct playback, every film has a matching MP3, timed
 transcript and subtitle file. The MP4 already includes its sound.
 
-R   4m12s   Previously        Holds on Crossing. Wait for everyone.
-B   1m45s   The Five          Holds on the wizard's hand. Turn to Andy.
-I   0m46s   The Intrusion     After a PC responds to the moving kobold.
+R   3m17s   Previously        Holds on Crossing. Wait for everyone.
+B   1m31s   The Five          Holds on the wizard's hand. Turn to Andy.
+I   0m35s   The Intrusion     After a PC responds to the moving kobold.
                               Hold the Visitor. Skip if play changed it.
 X          Dark              Ask Andy where Floyd hears the picks.
                               Leave the memory and its detail to the table.
-W   0m41s   The Wreck         Hold the three shades. Switch to S21 07.
-M   0m25s   The Brothers      Recall the return first. Let the silence sit.
-F   0m42s   The Door          Only after agreement. Echo Andy's detail live
+W   0m32s   The Wreck         Hold the three shades. Switch to S21 07.
+M   0m19s   The Brothers      Recall the return first. Let the silence sit.
+F   0m32s   The Door          Only after agreement. Echo Andy's detail live
                               first. Ends on black in either reality.
 
 ROLL20    TUG4.1    /    Session 21 - The Day the Wizard Was Afraid

@@ -167,6 +167,10 @@ If the party visits the camp, the planned dragon flyover occurs there, continues
 
 ## Needs Resolution
 
+### Resolved by Scott on December 26, 2026 — Mek’s return
+
+Scott confirmed the party carried Mek to Dragon’s Rest, consistent with the Session 15 log and timeline. Earlier NPC and location notes attributed the carry to Minn. Minn requested the return and said “He came home.” No individual carrier is specified.
+
 ### Historical Seagrow chronology - recovered October 1, 2026
 
 Scott's saved Session 10 update places Brother Kai's claw awakening during meditation before the elder mushrooms. His Session 11 update later describes meeting the elder mushrooms "for the first time." Preserve the established Session 10 awakening and Session 11 healing; clarify whether the later wording meant first proper conversation or is a recap error. Do not silently move the awakening or invent a second group of elders.

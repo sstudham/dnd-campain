@@ -1,104 +1,104 @@
 1
-00:00:00,650 --> 00:00:04,421
+00:00:00,472 --> 00:00:04,046
 The five of you open your eyes. The candles are gone.
 
 2
-00:00:04,851 --> 00:00:07,538
+00:00:04,083 --> 00:00:06,870
 You're standing on a bridge of black stone.
 
 3
-00:00:07,788 --> 00:00:13,163
+00:00:06,907 --> 00:00:12,093
 Far below, a river spills over the edge of a mountain, and falls into the stars.
 
 4
-00:00:14,383 --> 00:00:17,503
+00:00:12,130 --> 00:00:15,213
 Behind you, something enormous shifts its weight.
 
 5
-00:00:17,973 --> 00:00:19,214
+00:00:15,370 --> 00:00:16,657
 Lennithon.
 
 6
-00:00:19,914 --> 00:00:23,341
+00:00:16,694 --> 00:00:19,843
 Throk, you burned one of his guards from the inside out.
 
 7
-00:00:23,431 --> 00:00:26,536
+00:00:19,880 --> 00:00:23,546
 It still got back up long enough to seal you in.
 
 8
-00:00:26,846 --> 00:00:29,643
+00:00:23,583 --> 00:00:26,435
 Remember how Lennithon stopped the next one?
 
 9
-00:00:30,243 --> 00:00:32,250
+00:00:26,472 --> 00:00:28,537
 He lifted one claw.
 
 10
-00:00:33,060 --> 00:00:35,431
+00:00:28,574 --> 00:00:30,750
 A shadow races across the bridge.
 
 11
-00:00:35,451 --> 00:00:40,243
+00:00:30,787 --> 00:00:35,287
 A slab of rock the size of the keep at Greenest is tumbling straight at you.
 
 12
-00:00:40,313 --> 00:00:42,254
-Lennithon turns his head.
+00:00:35,324 --> 00:00:37,315
+Then Lennithon turns his head.
 
 13
-00:00:42,784 --> 00:00:44,598
+00:00:37,352 --> 00:00:39,528
 You taste copper.
 
 14
-00:00:49,618 --> 00:00:54,058
+00:00:43,750 --> 00:00:49,935
 When you can see again, fine grey dust is settling on your shoulders.
 
 15
-00:00:56,328 --> 00:00:59,322
+00:00:49,972 --> 00:00:52,611
 An old man walks toward you through the dust.
 
 16
-00:00:59,472 --> 00:01:02,171
+00:00:52,648 --> 00:00:55,306
 He looks from face to face, counting.
 
 17
-00:01:02,521 --> 00:01:05,017
+00:00:55,343 --> 00:00:57,824
 When he gets to five, he smiles.
 
 18
-00:01:05,367 --> 00:01:08,857
+00:00:57,861 --> 00:01:01,241
 Brother Kai. Pat-Benatar. Severed Whisper. Throk.
 
 19
-00:01:09,007 --> 00:01:12,326
+00:01:01,278 --> 00:01:04,287
 You know him. He's the wizard you saw at the monastery.
 
 20
-00:01:12,376 --> 00:01:16,232
+00:01:04,324 --> 00:01:08,167
 The one who warned you that more than one world was in danger.
 
 21
-00:01:16,712 --> 00:01:19,497
+00:01:08,204 --> 00:01:10,926
 Floyd, you've never seen this man before.
 
 22
-00:01:20,267 --> 00:01:22,906
+00:01:10,963 --> 00:01:13,519
 Behind you, the great wings fold.
 
 23
-00:01:24,056 --> 00:01:29,917
+00:01:13,556 --> 00:01:19,197
 Lennithon lowers his head until his jaw rests on the stone at the old man's feet.
 
 24
-00:01:31,887 --> 00:01:36,187
-The old man steps around the dragon, and holds out his hand to you.
+00:01:19,426 --> 00:01:23,789
+The old man steps around the dragon and offers you his hand.
 
 25
-00:01:36,857 --> 00:01:38,582
-[Wizard] Floyd GoldSeeker.
+00:01:23,880 --> 00:01:25,347
+Floyd GoldSeeker.
 
 26
-00:01:39,032 --> 00:01:41,587
+00:01:25,630 --> 00:01:27,866
 I was hoping I'd get to meet you.
 

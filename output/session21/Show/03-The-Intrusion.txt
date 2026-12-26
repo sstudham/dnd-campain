@@ -1,23 +1,23 @@
-﻿00:01   Narrator   The old man makes the same small turn of his wrist.
+﻿00:00   Narrator   The old man makes the same small turn of his wrist.
 
-00:05   Narrator   Every last spark hangs still in the air.
+00:04   Narrator   Every last spark hangs still in the air.
 
-00:08   Narrator   The little creature takes another step.
+00:07   Narrator   The little creature takes another step.
 
-00:12   Narrator   The wizard closes his hand. The whole camp is gone.
+00:09   Narrator   The wizard closes his hand. The whole camp is gone.
 
-00:16   Narrator   The creature is still here.
+00:13   Narrator   The creature is still here.
 
-00:19   Narrator   For an instant, you can feel the cushions beneath you in the cave.
+00:15   Narrator   For an instant, you can feel the cushions beneath you in the cave.
 
-00:24   Narrator   Then the cave is gone. The black stone is back.
+00:19   Narrator   Then the cave is gone. The black stone is back.
 
-00:29   Narrator   The old man looks down at his hand.
+00:21   Narrator   The old man looks down at his hand.
 
-00:32   Narrator   He tries again.
+00:24   Narrator   He tries again.
 
-00:34   Narrator   This time, nothing happens.
+00:26   Narrator   This time, nothing happens.
 
-00:38   Narrator   A voice comes from the little figure.
+00:28   Narrator   A voice comes from the little figure.
 
-00:41   Visitor   Please. Stop hurting them.
+00:31   Visitor   Please. Stop hurting them.

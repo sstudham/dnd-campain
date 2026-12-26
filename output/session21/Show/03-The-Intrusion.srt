@@ -1,48 +1,48 @@
 1
-00:00:01,280 --> 00:00:04,825
+00:00:00,977 --> 00:00:04,493
 The old man makes the same small turn of his wrist.
 
 2
-00:00:05,430 --> 00:00:08,031
+00:00:04,521 --> 00:00:07,127
 Every last spark hangs still in the air.
 
 3
-00:00:08,876 --> 00:00:11,530
+00:00:07,165 --> 00:00:09,475
 The little creature takes another step.
 
 4
-00:00:12,425 --> 00:00:16,025
+00:00:09,505 --> 00:00:13,026
 The wizard closes his hand. The whole camp is gone.
 
 5
-00:00:16,820 --> 00:00:18,931
+00:00:13,056 --> 00:00:15,257
 The creature is still here.
 
 6
-00:00:19,976 --> 00:00:24,216
+00:00:15,301 --> 00:00:19,074
 For an instant, you can feel the cushions beneath you in the cave.
 
 7
-00:00:24,941 --> 00:00:28,105
+00:00:19,106 --> 00:00:21,933
 Then the cave is gone. The black stone is back.
 
 8
-00:00:29,190 --> 00:00:31,659
+00:00:21,970 --> 00:00:24,455
 The old man looks down at his hand.
 
 9
-00:00:32,474 --> 00:00:34,092
+00:00:24,483 --> 00:00:26,143
 He tries again.
 
 10
-00:00:34,917 --> 00:00:37,027
+00:00:26,181 --> 00:00:28,298
 This time, nothing happens.
 
 11
-00:00:38,172 --> 00:00:40,556
+00:00:28,330 --> 00:00:31,071
 A voice comes from the little figure.
 
 12
-00:00:41,501 --> 00:00:44,158
+00:00:31,128 --> 00:00:33,466
 Please. Stop hurting them.
 

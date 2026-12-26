@@ -1,11 +1,11 @@
 ﻿00:01   Narrator   Back at the rotunda, the last of the stirges falls.
 
-00:05   Narrator   Minn is on his knees beside his brother.
+00:04   Narrator   Minn is on his knees beside his brother.
 
-00:09   Narrator   You know what he asked you to do. You know how far you carried Mek.
+00:07   Narrator   You know what he asked you to do. You know how far you carried Mek.
 
-00:13   Narrator   This time, before Minn can ask, there's a sound.
+00:10   Narrator   This time, before Minn can ask, there's a sound.
 
-00:18   Narrator   His brother takes a breath.
+00:13   Narrator   His brother takes a breath.
 
-00:21   Narrator   Mek opens his eyes.
+00:15   Narrator   Mek opens his eyes.

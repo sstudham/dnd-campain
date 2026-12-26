@@ -1,24 +1,24 @@
 1
-00:00:01,280 --> 00:00:04,783
+00:00:01,061 --> 00:00:04,435
 Back at the rotunda, the last of the stirges falls.
 
 2
-00:00:05,388 --> 00:00:08,502
+00:00:04,463 --> 00:00:07,381
 Minn is on his knees beside his brother.
 
 3
-00:00:09,347 --> 00:00:13,189
+00:00:07,406 --> 00:00:10,839
 You know what he asked you to do. You know how far you carried Mek.
 
 4
-00:00:13,854 --> 00:00:17,108
+00:00:10,859 --> 00:00:13,787
 This time, before Minn can ask, there's a sound.
 
 5
-00:00:18,253 --> 00:00:20,144
+00:00:13,825 --> 00:00:15,765
 His brother takes a breath.
 
 6
-00:00:21,849 --> 00:00:23,827
+00:00:15,853 --> 00:00:17,543
 Mek opens his eyes.
 

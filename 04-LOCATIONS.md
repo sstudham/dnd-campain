@@ -52,7 +52,7 @@ The council puzzle uses a wagon road through the chalk cut, an east drainage tra
 ## Important Details
 
 * Minn asked the party to return Mek's body to Dragon's Rest; the party fulfilled that promise in Session 15.
-* Minn carried Mek home and said, "He came home."
+* The party carried Mek home. Minn said, "He came home."
 * The party sailed away from Stormwreck Isle after Runara and Aidron directed them to follow the dragons for further answers about the wound.
 * After Stormwreck disappeared behind them, Pat Benatar's scale warmed and a distant golden light and vast winged shadow appeared beyond the horizon.
 

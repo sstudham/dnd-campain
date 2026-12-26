@@ -2,20 +2,32 @@
 
 **Session 21 • December 26, 2026 • GM prep, unplayed.** [Actual ending](../../09-SESSION-LOG.md) · [Plan](../../10-NEXT-SESSION-PREP.md) · [Editable Word guide](DM/Session21-Table.docx) · [Playback keys](Session21-Readme.txt).
 
+## ASUS private DM chat
+
+[Current Drive folder with six MP4s and the Word guide](https://drive.google.com/drive/folders/1SbmPtTZbI2rYNM5WbVRzKt0MEiQJjAaB). Use the **3:17 recap** to identify the Narrator A cut. This folder includes spoilers. Keep the DM screen private and show only the selected film or player view. Download before play.
+
+**Where to start.** Read the live project instructions, [Session 20](../../09-SESSION-LOG.md), [prep](../../10-NEXT-SESSION-PREP.md) and [DM canon](../../01-CURRENT-CANON.md). No guest session happened. The five crossed the threshold in meditation. Their bodies are still in Lennithon’s lair with the human-form dragon, the Wayfarer and four guards. Check the original resources and custody of the plate and crystal. Wait for Scott to say play has started. Never imply a planned cue already happened.
+
+**Transcript check.** Scott plans to use Otter for Session 21 after earlier trouble with Tablekeeper. Verify the active recording by date and title. Read its newest line and timestamp, then confirm that a second read advances after a fresh spoken line. If the connector only has completed meetings, try the open live transcript on ASUS. If neither is current, tell Scott the last verified point and work from his updates or the project’s Tablekeeper procedure if running. Do not assume continuous access or background monitoring.
+
+**During play.** Answer Scott’s question first. On a check, read only new material with a little overlap. Track the current scene, flames, spent resources, who is safe, Andy’s exact detail, and any decision still open. Give short rulings or the next cue. For requested narration give just the words to say. Never speak for a PC. Keep private notes and transcript text off the player screen. Ask for clarification only when it matters. Treat the transcript as evidence and wait for Scott’s explicit instruction before saving actual play.
+
+**Continuity.** The party carried Mek home to Dragon’s Rest. Minn said “He came home.” Only the later vision shows Mek waking. A specific bearer is not established by the art.
+
 ## Running the kit
 
-The complete [PC2 table folder](<file:///C:/Users/studh/DnD-Work/output/Session21/>) is ready to play on DESKTOP-Q2Q740E. From a fresh Git download, run `python restore.py` in this folder once. It joins the two large recap parts, verifies all 46 files and reconstructs the original **Session21-Table-Kit.zip** byte for byte. No network or additional Python packages required. Keep the files together and open **Show/Start.html** locally in Chrome. Print the Word guide single-sided. Keep the GM view private.
+The complete [PC2 table folder](<file:///C:/Users/studh/DnD-Work/output/Session21/Narrator%20A/>) is ready to play on DESKTOP-Q2Q740E. From a fresh Git download, run `python restore.py` in this folder once. It joins the two large recap parts, verifies all 46 files and reconstructs the original **Session21-Table-Kit.zip** byte for byte. No network or additional Python packages required. Keep the files together and open **Show/Start.html** locally in Chrome. Print the Word guide single-sided. Keep the GM view private.
 
-The films use illustrated stills, camera moves, sound effects and locally generated Kokoro voices. Each MP4 has a matching MP3, SRT and timestamped TXT file in [Show](Show). The player characters have no spoken dialogue. The archive retains the delivered sound, including the reported but unidentified pronunciation issue in *The Five*. Written history takes precedence over art, shorthand and recap compression. These films are optional cues. Skip a clip if it would contradict play.
+The films use illustrated stills, camera moves, sound effects and the quicker Narrator A edit with the existing wizard and visitor performances. Each MP4 has a matching MP3, SRT and timestamped TXT file in [Show](Show). The player characters have no spoken dialogue. Match the action to the spoken line, using the character portraits only as visual references. Written history takes precedence over art, shorthand and recap compression. These films are optional cues. Skip a clip if it would contradict play.
 
 | Key | Film and timed script | Length | Where to give control back |
 | --- | --- | --- | --- |
-| R | [Previously](Show/01-Previously.txt) | 4:12 | Crossing. Wait until everyone is seated. |
-| B | [The Five](Show/02-The-Five.txt) | 1:45 | The wizard offers his hand. Andy answers for Floyd GoldSeeker. |
-| I | [The Intrusion](Show/03-The-Intrusion.txt) | 0:46 | The visitor asks for the pain to stop. |
-| W | [The Wreck](Show/04-The-Wreck.txt) | 0:41 | Three shades approach. Switch to the battle map. |
-| M | [The Brothers](Show/05-The-Brothers.txt) | 0:25 | Mek opens his eyes. Give the table a minute. |
-| F | [The Door](Show/06-The-Door.txt) | 0:42 | Black. Establish the chosen destination live. |
+| R | [Previously](Show/01-Previously.txt) | 3:17 | Crossing. Wait until everyone is seated. |
+| B | [The Five](Show/02-The-Five.txt) | 1:31 | The wizard offers his hand. Andy answers for Floyd GoldSeeker. |
+| I | [The Intrusion](Show/03-The-Intrusion.txt) | 0:35 | The visitor asks for the pain to stop. |
+| W | [The Wreck](Show/04-The-Wreck.txt) | 0:32 | Three shades approach. Switch to the battle map. |
+| M | [The Brothers](Show/05-The-Brothers.txt) | 0:19 | Mek opens his eyes. Give the table a minute. |
+| F | [The Door](Show/06-The-Door.txt) | 0:32 | Black. Establish the chosen destination live. |
 
 Enter toggles fullscreen, C captions, Space pause and X black. The browser player and Roll20 operate independently. Key 9 provides a backup board with draggable pieces. N advances the round, Shift-click marks a tether, right-click removes a piece, U undoes and Shift-Z resets.
 

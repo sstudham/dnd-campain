@@ -1,344 +1,344 @@
 {
-  "zip_sha256": "0166d820f103f7489aa3caf763cfeaa18b601742c703cfa824132db31e6987ab",
+  "zip_sha256": "15af5fa209285a321948bb4cd9e8289539ae14afcf8c5feb54be78d1611fc850",
   "parts": {
-    "Show/01-Previously.mp4.part1": "dd85592e7ca954417a3ca8f409354cf10c613ef9b0dfffc955e8e018dadb61f6",
-    "Show/01-Previously.mp4.part2": "3adbdd450fc7473c914405ddc2d8db2495acf81f811ba632dd8b8cedf10843f4"
+    "Show/01-Previously.mp4.part1": "b858a424cafbb9273eaf1f5748ad22385f45234c6e48681429d4b69781ca4e8c",
+    "Show/01-Previously.mp4.part2": "4e9af01ebfabea46ef9d71ae3f99f5327a2becd1bb27edefa166e472b6f25671"
   },
   "files": {
     "Session21-Readme.txt": {
-      "sha256": "15d88a3975fcfecb11bb23490e994dc09cdf00fb9fe870ef8ebe3c51269f8364",
+      "sha256": "92cb8094b10fdf617771d5a35688de37ca63c7e4c6be06c59fc4f7c587b27768",
       "time": [
         2026,
         12,
         26,
-        7,
-        57,
-        10
+        9,
+        22,
+        18
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "DM/Session21-Table.docx": {
-      "sha256": "4a3b6365861747d6004cddfbbecf4a67766db2edfe2df4fe2047662b189e7eb4",
+      "sha256": "289275b2b285dc9ca06aea26ceada7b3a57591870236e9438752118d393abe31",
       "time": [
         2026,
         12,
         26,
-        7,
-        56,
-        26
+        9,
+        22,
+        18
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/01-Previously.mp3": {
-      "sha256": "7800eaef7ac8df275b43a5deeed7645fc72afda73fd832cd05cf5158846e610d",
+      "sha256": "acf2ec34724d886e021352963c022340018cc5b5eb241b82f7abfda21104985c",
       "time": [
         2026,
         12,
         26,
+        9,
         7,
-        42,
-        8
+        32
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/01-Previously.mp4": {
-      "sha256": "e3103364ea1db126086ebe6ba4b20087f8bd30c2ec248dd2d13d2b9ac5d78044",
+      "sha256": "bd3fbb600c1a1234e7a05318fc13cc53922dc207a521c93f7de33eb5f33c01e5",
       "time": [
         2026,
         12,
         26,
-        7,
-        56,
-        10
+        9,
+        22,
+        8
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/01-Previously.srt": {
-      "sha256": "16d26b878f22a2f64c33ea66598ae64bdcb06e371b102b1735fa19a169b490b4",
+      "sha256": "d670f1c126a31e7a1814ac9216abe77829afa9f97e4ce834080a921e44a33fb2",
       "time": [
         2026,
         12,
         26,
+        9,
         7,
-        42,
-        8
+        28
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/01-Previously.txt": {
-      "sha256": "d65c15e759d3e2c3766960375a2d197db894e366b6ab58298c152661c2ca34b8",
+      "sha256": "f734f5c2bfa144246fdcc2b4db95c334880d9220de1447da645d02b8851672cb",
       "time": [
         2026,
         12,
         26,
+        9,
         7,
-        42,
-        8
+        28
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/02-The-Five.mp3": {
-      "sha256": "32baaf5cb73aa2ba59cb64db58544182bf62b443d77845534e6007179d64ad01",
+      "sha256": "4400084ebb8077bd6fc662c1b322b91b6e2e3748515c841d388134317975162f",
       "time": [
         2026,
         12,
         26,
+        9,
         7,
-        47,
-        30
+        58
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/02-The-Five.mp4": {
-      "sha256": "c35066f5392e44007c3fc159dc93f9565b4ff321b3c0c067021b4dd3382a399d",
+      "sha256": "91c1d576d1c9c9a9f3f7a25d412156913d21f4c9dbc7894b6129b23072aa4e9e",
       "time": [
         2026,
         12,
         26,
-        7,
-        47,
-        30
+        9,
+        8,
+        4
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/02-The-Five.srt": {
-      "sha256": "a381877f48cbeb144f579c1bb5430d38a9252f1919611716b17963c8497d95fa",
+      "sha256": "3c0aec7614e94cdca28fbf598cf3e793348b5f6c6b2ae97e642af18c165616f1",
       "time": [
         2026,
         12,
         26,
+        9,
         7,
-        47,
-        30
+        58
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/02-The-Five.txt": {
-      "sha256": "cf50d79459841934edd658c167ba751364a9e185ee02c1e5720409d64580c9fa",
+      "sha256": "e8661ff05e06b9ce2e7c8785048f4fd90e08820074959aea5fc3a07f9060791c",
       "time": [
         2026,
         12,
         26,
+        9,
         7,
-        47,
-        30
+        58
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/03-The-Intrusion.mp3": {
-      "sha256": "35a067d4f77c2494fe3b20bbc46d5ec1759c123bde61ccf0162c4146ba2b38c5",
+      "sha256": "22c1efc3a82bb74bf83e90898d9badf3b448a25e1720e03a432782473c3bb3d2",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        24
+        9,
+        8,
+        8
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/03-The-Intrusion.mp4": {
-      "sha256": "3106b89e1baeafbef7d01fee992a785c5a1fc2e2036e49376cfbdeab3af0adeb",
+      "sha256": "d284356084ce74526ddf7e8a00f93bf07a03d07a227ca1b91385549294296496",
       "time": [
         2026,
         12,
         26,
-        7,
-        48,
+        9,
+        21,
         44
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/03-The-Intrusion.srt": {
-      "sha256": "a69e700d7303cb8492719eb01110bd9f9414c014b3127bdc27b085720d3c6a85",
+      "sha256": "e1085704868b624e54b4794764b981aecce32243545ed3be6ed96f3cc7dc5d10",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        24
-      ],
-      "system": 0,
-      "attributes": 2176188416
-    },
-    "Show/03-The-Intrusion.txt": {
-      "sha256": "ddd8322014b92b88d438e020d0377ba751999dd05afde16eb3e7709541a4cbfd",
-      "time": [
-        2026,
-        12,
-        26,
-        7,
-        43,
-        24
-      ],
-      "system": 0,
-      "attributes": 2176188416
-    },
-    "Show/04-The-Wreck.mp3": {
-      "sha256": "c46fdfec9a4372ac9e445fa7251cf2cd555e462eab69f597e1947ab7fe3b2b0c",
-      "time": [
-        2026,
-        12,
-        26,
-        7,
-        43,
-        28
-      ],
-      "system": 0,
-      "attributes": 2176188416
-    },
-    "Show/04-The-Wreck.mp4": {
-      "sha256": "423db2f6bfdb31d533f60b5ef12f0112c4879fc3afca3ab6297ec4b41ef9a9ec",
-      "time": [
-        2026,
-        12,
-        26,
-        7,
-        49,
+        9,
+        8,
         6
       ],
       "system": 0,
       "attributes": 2176188416
     },
-    "Show/04-The-Wreck.srt": {
-      "sha256": "4d746b330b8769381d32dc7c41b64c43f8d33c353885072c376f1e405cf02392",
+    "Show/03-The-Intrusion.txt": {
+      "sha256": "eec7cb4e65e3ecc9127e04e04165ac805b97c0e6562a2169f1747762ce3b4450",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        28
+        9,
+        8,
+        6
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.mp3": {
+      "sha256": "7f462f99f8ebdd62f5a016816018d978fce2174f70dce94a657822c1b7e3f93f",
+      "time": [
+        2026,
+        12,
+        26,
+        9,
+        8,
+        14
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.mp4": {
+      "sha256": "ed055153727176e3cd1503714af9bdfc676a2b575512bdcc12104933775d1eab",
+      "time": [
+        2026,
+        12,
+        26,
+        9,
+        18,
+        54
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.srt": {
+      "sha256": "d3e9640dde0063fc69263d2d8fe97ce4b6f4da07c869dfb877016bfee1aacaab",
+      "time": [
+        2026,
+        12,
+        26,
+        9,
+        8,
+        14
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/04-The-Wreck.txt": {
-      "sha256": "891e155de1f33e98710c20b64962ebf16ebed4a30416872fd65d6535b7b0a35c",
+      "sha256": "18857ba482d60b13270d52b3e6665c311b53931662465e75a193b02cb823d5be",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        28
+        9,
+        8,
+        14
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/05-The-Brothers.mp3": {
-      "sha256": "9e0ee61ee6cfb526c069f1cb7b67053ca19a3c5bb4230ccc2c21635fc2857eec",
+      "sha256": "4f08c5ddc1a455d42cc2b2a01ad4609faa2966ee9b966bb99790930690465982",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        30
+        9,
+        8,
+        18
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/05-The-Brothers.mp4": {
-      "sha256": "2c01a1c57e10ac3f120c74022dcc7bcc1f72a0615f1730e9adb0dc1eecfb71c7",
+      "sha256": "c632aad489d0c041e5a0446a775f19409fb9028b4c1094cc16136c3ac3363055",
       "time": [
         2026,
         12,
         26,
-        7,
-        49,
-        20
+        9,
+        16,
+        8
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/05-The-Brothers.srt": {
-      "sha256": "36b07d64672006f14efc8ce602ad7322dca711ad55ec25746d8300df26ec1af9",
+      "sha256": "41d8d976f2e6add9e899ab473967a36cfce26aa6394e1565442b5147d795b1ad",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        30
+        9,
+        8,
+        18
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/05-The-Brothers.txt": {
-      "sha256": "71f92cd0c3eceed09b7fbbb59acadb3d0b2f5e5b286dccdefec32f16ee35d561",
+      "sha256": "1c7aea4edd135ca13c4f27d657f15048d21b643d4a1b718b4bfc24f2f52e1e6b",
       "time": [
         2026,
         12,
         26,
-        7,
-        43,
-        30
+        9,
+        8,
+        18
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/06-The-Door.mp3": {
-      "sha256": "42e8b3f8d7a998e2cc384b7cf2f9d0d53ea4c79092417bae9efe6785af0d1c7a",
+      "sha256": "29dd60df83397a12e32633c3e58f6754c270da56f45ace73c4940ab3469d6717",
       "time": [
         2026,
         12,
         26,
-        7,
-        42,
-        36
+        9,
+        8,
+        22
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/06-The-Door.mp4": {
-      "sha256": "26e2c98b40b8db77317aa1880346a2e934071a79716db5d5d2fe87f7c9a7ff0a",
+      "sha256": "bce08b9aa695b985081e4e00e52616755773923430f0557a10f1ced6fed73320",
       "time": [
         2026,
         12,
         26,
-        7,
-        49,
-        48
+        9,
+        21,
+        40
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/06-The-Door.srt": {
-      "sha256": "a5010d55d6b79bcbdef2264b082a41e53881e41238ca182551d52dc93411322a",
+      "sha256": "37e6a6f595c28cd0acc2daa28b0ae17a28ea08cae0c0a7aa5f067ac369b36882",
       "time": [
         2026,
         12,
         26,
-        7,
-        42,
-        36
+        9,
+        8,
+        22
       ],
       "system": 0,
       "attributes": 2176188416
     },
     "Show/06-The-Door.txt": {
-      "sha256": "704fbbe6d377b68a72415a17c73be01dd0cc43f98175826edbfc00147ae564cf",
+      "sha256": "de9bd16854b03f398498d018443bfb271b0738623ee786c072cbcb8ea1001315",
       "time": [
         2026,
         12,
         26,
-        7,
-        42,
-        36
+        9,
+        8,
+        22
       ],
       "system": 0,
       "attributes": 2176188416
@@ -591,14 +591,14 @@
       "attributes": 2176188416
     },
     "Show/Start.html": {
-      "sha256": "0df05936dc7638f4f705d7e16fe8e0d91ad003c7f2dbb417b6def7a9accf4ac6",
+      "sha256": "cbe246a286ea23b84c611b7c4f8af9f8a6ee84960140165cf8db86cf160844c4",
       "time": [
         2026,
         12,
         26,
-        7,
-        47,
-        30
+        9,
+        22,
+        18
       ],
       "system": 0,
       "attributes": 2176188416
