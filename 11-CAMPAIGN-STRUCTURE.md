@@ -467,6 +467,8 @@ If still relevant, follow the plate beyond the chalk-cut couriers, return to cam
 
 Only if actual leads and player choices support it, prepare contact with an independent dragon. DM truth: Lennithon is interested in both the intact plate and the contents beyond the arch. Keep his deeper reasons unrevealed until Scott develops them; retire the earlier fixed demand to seal the vault against a territorial surge. His identity must be earned in play, not supplied by the Session 17 flyover. He is not simply Frulam’s boss. Any link to the Stormwreck omen remains unresolved.
 
+**December 26, 2026 update.** Scott chose [The Day the Wizard Was Afraid](10-NEXT-SESSION-PREP.md) for Session 21, continuing the Session 20 vision. No guest sessions occurred. The wizard survives his protective sacrifice and disappears. The intended milestone is level 3 at the close, still unplayed. The foundations, council and intervention below remain possible later Greenest material. Their original numbers no longer set the schedule.
+
 #### Session 21  Under the foundations
 
 Explore the buried vault through a recovered route or an engineered bypass. Second puzzle: use a relief diagram to divert one test pulse into an empty drainage chamber before isolating the damaged branch. Missteps reveal where the pressure goes and close routes, rather than resetting progress. Floyd shares authority with trained townspeople. Answer: this site redirects a local disturbance; it is not the origin of the wound.
