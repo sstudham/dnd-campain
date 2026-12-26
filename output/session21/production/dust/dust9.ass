@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Dust,Arial,20,&H00BCDEFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.53,Dust,,0,0,0,,{\move(1034,511,890,337)\fs11\blur1.2\alpha&H76&\fad(550,620)}•
+Dialogue: 0,0:00:02.32,0:00:05.53,Dust,,0,0,0,,{\move(552,390,451,316)\fs19\blur2.1\alpha&H73&\fad(550,620)}•
+Dialogue: 0,0:00:01.48,0:00:03.30,Dust,,0,0,0,,{\move(783,822,741,724)\fs10\blur1.1\alpha&H65&\fad(550,620)}•
+Dialogue: 0,0:00:03.17,0:00:08.05,Dust,,0,0,0,,{\move(1517,846,1482,639)\fs9\blur1.0\alpha&H76&\fad(550,620)}•
+Dialogue: 0,0:00:01.29,0:00:03.74,Dust,,0,0,0,,{\move(314,840,178,746)\fs7\blur0.8\alpha&H83&\fad(550,620)}•
+Dialogue: 0,0:00:02.62,0:00:06.82,Dust,,0,0,0,,{\move(2005,511,1906,428)\fs19\blur2.1\alpha&H5B&\fad(550,620)}•
+Dialogue: 0,0:00:01.67,0:00:05.84,Dust,,0,0,0,,{\move(291,602,126,498)\fs13\blur1.4\alpha&H63&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:03.51,Dust,,0,0,0,,{\move(1967,281,1820,43)\fs14\blur1.6\alpha&H74&\fad(550,620)}•
+Dialogue: 0,0:00:01.16,0:00:04.89,Dust,,0,0,0,,{\move(605,482,516,279)\fs9\blur1.0\alpha&H6D&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:01.79,Dust,,0,0,0,,{\move(808,991,691,802)\fs11\blur1.2\alpha&H7B&\fad(550,620)}•
+Dialogue: 0,0:00:02.92,0:00:07.87,Dust,,0,0,0,,{\move(52,570,-45,389)\fs10\blur1.1\alpha&H82&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:04.41,Dust,,0,0,0,,{\move(852,311,723,135)\fs20\blur2.2\alpha&H8A&\fad(550,620)}•
+Dialogue: 0,0:00:03.11,0:00:06.87,Dust,,0,0,0,,{\move(1134,703,975,504)\fs18\blur2.0\alpha&H7C&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:02.59,Dust,,0,0,0,,{\move(1986,472,1814,295)\fs15\blur1.7\alpha&H73&\fad(550,620)}•
+Dialogue: 0,0:00:02.66,0:00:06.98,Dust,,0,0,0,,{\move(1234,1023,1118,948)\fs7\blur0.8\alpha&H92&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:03.24,Dust,,0,0,0,,{\move(269,983,158,936)\fs22\blur2.4\alpha&H6A&\fad(550,620)}•

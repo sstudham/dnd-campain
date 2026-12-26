@@ -1,0 +1,742 @@
+{
+  "01-Previously": {
+    "mix": "audio/01-Previously.flac",
+    "mix_sha256": "99d09a3764cc2178e49e9fec452605f51c60adb779970a7bde264e88f7c52855",
+    "shots": [
+      {
+        "key": "Bshaft",
+        "start_frame": 0,
+        "frames": 152,
+        "image": "art/01-01-Bshaft.png",
+        "sha256": "1385cb6f338fc8cef20bfe3e81c27702a35fdc79d36699d7e925ce5cda7c0aad",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.58+(-0.5700000000000001)*(0.5-0.5*cos(PI*on/152))':x='(iw-iw/zoom)*0.83':y='(ih-ih/zoom)*0.48':d=152:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.57,format=yuv420p"
+      },
+      {
+        "key": "Bgloom",
+        "start_frame": 152,
+        "frames": 79,
+        "image": "art/01-02-Bgloom.png",
+        "sha256": "d46c38786818b58af857dcb2469f90bbf45f62677018d3fa845dd0f87b97f0e6",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.28+(-0.27)*(0.5-0.5*cos(PI*on/79))':x='(iw-iw/zoom)*0.58':y='(ih-ih/zoom)*0.5':d=79:s=1920x1080:fps=24,setsar=1,fade=t=out:st=2.9116666666666666:d=0.34,format=yuv420p"
+      },
+      {
+        "key": "Memory",
+        "start_frame": 231,
+        "frames": 118,
+        "image": "art/01-03-Memory.jpg",
+        "sha256": "b0e1fb07dea9b2919fc2b740690abf8a0f69f89708601b6485228e20d58c216d",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.19999999999999996)*(0.5-0.5*cos(PI*on/118))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.21':d=118:s=1920x1080:fps=24,setsar=1,drawtext=fontfile='C\\:/Windows/Fonts/georgia.ttf':text='The monastery':fontsize=58:fontcolor=0xffe5b1:shadowcolor=black:shadowx=2:shadowy=3:box=1:boxborderw=14:boxcolor=black@0.49:x=104:y=809:alpha='min(1\\,min(t*3\\,(4.916666666666667-t)*3))',fade=t=in:d=0.35,format=yuv420p"
+      },
+      {
+        "key": "Bworlds",
+        "start_frame": 349,
+        "frames": 101,
+        "image": "art/01-04-Bworlds.png",
+        "sha256": "bc07133e9e1f7506f8156c8ae7d3442545215e11de758bdf2dfb1ee993de50e5",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.1399999999999999)*(0.5-0.5*cos(PI*on/101))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.44':d=101:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Joining",
+        "start_frame": 450,
+        "frames": 93,
+        "image": "art/01-05-Joining.png",
+        "sha256": "59a2865afa5f98a08ec7f3906127b4c07e9451c6fa924608a6a0ed9d2988d7ac",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.04+(-0.040000000000000036)*(0.5-0.5*cos(PI*on/93))':x='(iw-iw/zoom)*0.28':y='(ih-ih/zoom)*0.45':d=93:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "a4",
+        "start_frame": 543,
+        "frames": 74,
+        "image": "../Show/Art/02-Observatory.png",
+        "sha256": "d96efed7cbd3aac8dbcb9eae5870d3a92f578f27969c0b9b60e7267e7fe4cafd",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.1399999999999999)*(0.5-0.5*cos(PI*on/74))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.53':d=74:s=1920x1080:fps=24,setsar=1,drawtext=fontfile='C\\:/Windows/Fonts/georgia.ttf':text='Stormwreck Isle':fontsize=58:fontcolor=0xffe5b1:shadowcolor=black:shadowx=2:shadowy=3:box=1:boxborderw=14:boxcolor=black@0.49:x=104:y=809:alpha='min(1\\,min(t*3\\,(3.0833333333333335-t)*3))',format=yuv420p"
+      },
+      {
+        "key": "Bronze",
+        "start_frame": 617,
+        "frames": 85,
+        "image": "art/01-07-Bronze.png",
+        "sha256": "f981037b2e0d3fe22b1e357ba8c9982d08c529ba76eb1517a6172f458518d864",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.26+(-0.26)*(0.5-0.5*cos(PI*on/85))':x='(iw-iw/zoom)*0.55':y='(ih-ih/zoom)*0.38':d=85:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bpromise",
+        "start_frame": 702,
+        "frames": 150,
+        "image": "art/01-08-Bpromise.png",
+        "sha256": "2b5a615ba9c05fecc5d9299cd53a18122a26ac18afc18753e0cfd275c59d1fe5",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.24+(-0.22999999999999998)*(0.5-0.5*cos(PI*on/150))':x='(iw-iw/zoom)*0.39':y='(ih-ih/zoom)*0.4':d=150:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Promise",
+        "start_frame": 852,
+        "frames": 82,
+        "image": "art/01-09-Promise.png",
+        "sha256": "0efecd6aaa115d34f9e998b25070763f417ef676a77fa0e599395a3f81a81bee",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.33+(-0.31000000000000005)*(0.5-0.5*cos(PI*on/82))':x='(iw-iw/zoom)*0.69':y='(ih-ih/zoom)*0.61':d=82:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bhome",
+        "start_frame": 934,
+        "frames": 104,
+        "image": "art/01-10-Bhome.png",
+        "sha256": "2441c54e86574c5950b853adb15450804727399c6fa2939fc6be9e1604dcfe99",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.1299999999999999)*(0.5-0.5*cos(PI*on/104))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.68':d=104:s=1920x1080:fps=24,setsar=1,fade=t=out:st=3.953333333333333:d=0.34,format=yuv420p"
+      },
+      {
+        "key": "x10",
+        "start_frame": 1038,
+        "frames": 67,
+        "image": "art/01-11-x10.png",
+        "sha256": "e0765a8aa43f4164ec4835ac507d9c385d0bf9a96eeeab1d292ba3310f96021b",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.09+(-0.09000000000000008)*(0.5-0.5*cos(PI*on/67))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.41':d=67:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.35,format=yuv420p"
+      },
+      {
+        "key": "Mill",
+        "start_frame": 1105,
+        "frames": 106,
+        "image": "art/01-12-Mill.png",
+        "sha256": "f5070008186a1a4f1f9208b06643c37b1960a567aff0726cc5d50ab13e6e7e32",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.15999999999999992)*(0.5-0.5*cos(PI*on/106))':x='(iw-iw/zoom)*0.51':y='(ih-ih/zoom)*0.5':d=106:s=1920x1080:fps=24,setsar=1,drawtext=fontfile='C\\:/Windows/Fonts/georgia.ttf':text='Greenest':fontsize=58:fontcolor=0xffe5b1:shadowcolor=black:shadowx=2:shadowy=3:box=1:boxborderw=14:boxcolor=black@0.49:x=104:y=809:alpha='min(1\\,min(t*3\\,(4.416666666666667-t)*3))',format=yuv420p"
+      },
+      {
+        "key": "m3",
+        "start_frame": 1211,
+        "frames": 58,
+        "image": "art/01-13-m3.png",
+        "sha256": "ebb2869ed11e08118367843571e1c79a3da3dd93440a653a95ba59c626eb8166",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.35+(-0.19000000000000017)*(0.5-0.5*cos(PI*on/58))':x='(iw-iw/zoom)*0.74':y='(ih-ih/zoom)*0.6':d=58:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "x12",
+        "start_frame": 1269,
+        "frames": 64,
+        "image": "art/01-14-x12.png",
+        "sha256": "6ad2359f303bde167c0c4f3dce4d0aeb764fdc65f08106fc6b818287be1fad4c",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.1499999999999999)*(0.5-0.5*cos(PI*on/64))':x='(iw-iw/zoom)*0.6':y='(ih-ih/zoom)*0.58':d=64:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Broad",
+        "start_frame": 1333,
+        "frames": 69,
+        "image": "art/01-15-Broad.png",
+        "sha256": "aa9b6dc3554b3b11929d5817f75d712c1e4ff9d5970812a9032d5c5ce4334ef9",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.19999999999999996)*(0.5-0.5*cos(PI*on/69))':x='(iw-iw/zoom)*0.58':y='(ih-ih/zoom)*0.44':d=69:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "MillFight",
+        "start_frame": 1402,
+        "frames": 84,
+        "image": "art/01-16-MillFight.png",
+        "sha256": "ca3db4fbbc4f7c47cad71a97f6cad160582045dbd873d66a31db59f2916df590",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.22+(-0.21999999999999997)*(0.5-0.5*cos(PI*on/84))':x='(iw-iw/zoom)*0.52':y='(ih-ih/zoom)*0.45':d=84:s=1920x1080:fps=24,setsar=1,fade=t=out:st=3.12:d=0.34,format=yuv420p"
+      },
+      {
+        "key": "Scout",
+        "start_frame": 1486,
+        "frames": 64,
+        "image": "art/01-17-Scout.png",
+        "sha256": "427f0a21309a6128239d8ae31a612af046b148db41e72b01dfb15d3ef3de78ba",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.11999999999999988)*(0.5-0.5*cos(PI*on/64))':x='(iw-iw/zoom)*0.51':y='(ih-ih/zoom)*0.34':d=64:s=1920x1080:fps=24,setsar=1,drawtext=fontfile='C\\:/Windows/Fonts/georgia.ttf':text='North of Greenest':fontsize=58:fontcolor=0xffe5b1:shadowcolor=black:shadowx=2:shadowy=3:box=1:boxborderw=14:boxcolor=black@0.49:x=104:y=809:alpha='min(1\\,min(t*3\\,(2.6666666666666665-t)*3))',fade=t=in:d=0.35,format=yuv420p"
+      },
+      {
+        "key": "Btravel",
+        "start_frame": 1550,
+        "frames": 60,
+        "image": "art/01-18-Btravel.png",
+        "sha256": "be58d5e4a370ca43124503c669642f31c7a9a2899562eee57aa3303de52b9295",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.04+(0.1499999999999999)*(0.5-0.5*cos(PI*on/60))':x='(iw-iw/zoom)*0.41':y='(ih-ih/zoom)*0.43':d=60:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bcistern",
+        "start_frame": 1610,
+        "frames": 91,
+        "image": "art/01-19-Bcistern.png",
+        "sha256": "d9d7563d15003e2caa9abb35b07915b44715317a70af7e4897866ab58c572205",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.21+(-0.20999999999999996)*(0.5-0.5*cos(PI*on/91))':x='(iw-iw/zoom)*0.39':y='(ih-ih/zoom)*0.42':d=91:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bhole",
+        "start_frame": 1701,
+        "frames": 143,
+        "image": "art/01-20-Bhole.png",
+        "sha256": "6272a96544cf4537d10e8afa2272b5c1484ecf570821850f48ba8971ac7cc673",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.04+(0.52)*(0.5-0.5*cos(PI*on/143))':x='(iw-iw/zoom)*0.78':y='(ih-ih/zoom)*0.46':d=143:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Keyfire",
+        "start_frame": 1844,
+        "frames": 77,
+        "image": "art/01-21-Keyfire.png",
+        "sha256": "bd8d0b9af96110c06547010c198c64b6bbfcaadef4a7dd1ac09a95e7b59b50b0",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.1399999999999999)*(0.5-0.5*cos(PI*on/77))':x='(iw-iw/zoom)*0.58':y='(ih-ih/zoom)*0.36':d=77:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "lock",
+        "start_frame": 1921,
+        "frames": 88,
+        "image": "../Show/Art/lock.png",
+        "sha256": "9f4c3e312acc9700ced72e99c979b282e5a9d305e99a05f87d42f8ce270fb088",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.28)*(0.5-0.5*cos(PI*on/88))':x='(iw-iw/zoom)*0.7':y='(ih-ih/zoom)*0.45':d=88:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Kneel",
+        "start_frame": 2009,
+        "frames": 222,
+        "image": "art/01-23-Kneel.png",
+        "sha256": "bfe112566d7d5fec8d2e06b1f1bbf04e0c437113635dc70e330f48c8bc0c7cfb",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.82+(-0.8200000000000001)*(0.5-0.5*cos(PI*on/222))':x='(iw-iw/zoom)*0.9':y='(ih-ih/zoom)*0.33':d=222:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Strike",
+        "start_frame": 2231,
+        "frames": 126,
+        "image": "art/01-24-Strike.png",
+        "sha256": "223d9b01e2af30549783a8658735b116f08d64d549afb807db0b77f05837bc00",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.3799999999999999)*(0.5-0.5*cos(PI*on/126))':x='(iw-iw/zoom)*0.2':y='(ih-ih/zoom)*0.31':d=126:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Throk",
+        "start_frame": 2357,
+        "frames": 141,
+        "image": "art/01-25-Throk.png",
+        "sha256": "c51a1d748cbf1d470b26524781289e20b22b7e1946e1afdaa34a878480d0a1d8",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.6399999999999999)*(0.5-0.5*cos(PI*on/141))':x='(iw-iw/zoom)*0.98':y='(ih-ih/zoom)*0.34':d=141:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "arrow",
+        "start_frame": 2498,
+        "frames": 107,
+        "image": "../Show/Art/arrow.png",
+        "sha256": "5a00dd15307673deda6cd82e059f0fe1c46ec66495494841a21b022376192a44",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.84+(-0.8)*(0.5-0.5*cos(PI*on/107))':x='(iw-iw/zoom)*0.13':y='(ih-ih/zoom)*0.44':d=107:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Flood",
+        "start_frame": 2605,
+        "frames": 108,
+        "image": "art/01-27-Flood.png",
+        "sha256": "176e381a93caece5b0c8097e93394fc753e0094dcdd18a415e452b6dd20d2afb",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.3500000000000001)*(0.5-0.5*cos(PI*on/108))':x='(iw-iw/zoom)*0.54':y='(ih-ih/zoom)*0.9':d=108:s=1920x1080:fps=24,setsar=1,fade=t=out:st=4.12:d=0.34,format=yuv420p"
+      },
+      {
+        "key": "Bclosed",
+        "start_frame": 2713,
+        "frames": 63,
+        "image": "art/01-28-Bclosed.png",
+        "sha256": "94039fd4604ca689c02e2cd0db401bfc7fe7ae5493f4336ee9c5179939981075",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.21999999999999997)*(0.5-0.5*cos(PI*on/63))':x='(iw-iw/zoom)*0.86':y='(ih-ih/zoom)*0.33':d=63:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.35,format=yuv420p"
+      },
+      {
+        "key": "Border",
+        "start_frame": 2776,
+        "frames": 139,
+        "image": "../Show/Art/orders.png",
+        "sha256": "476d724cb4be9f9c32bc3891dbeaa04972a74d942c21ffe4fe9f1af40b3f60e7",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.22+(-0.20999999999999996)*(0.5-0.5*cos(PI*on/139))':x='(iw-iw/zoom)*0.47':y='(ih-ih/zoom)*0.47':d=139:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "l7",
+        "start_frame": 2915,
+        "frames": 60,
+        "image": "art/01-30-l7.png",
+        "sha256": "7b28cf341802a39d215d42d1fa433936ca2bf906b6e805e9dc0f1eee60a03391",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.15+(-0.1399999999999999)*(0.5-0.5*cos(PI*on/60))':x='(iw-iw/zoom)*0.44':y='(ih-ih/zoom)*0.4':d=60:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Guard",
+        "start_frame": 2975,
+        "frames": 174,
+        "image": "art/01-31-Guard.png",
+        "sha256": "4d383fd286252f073d559ff206b2b20191b92416fe3a52b4dec3450089158686",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.24)*(0.5-0.5*cos(PI*on/174))':x='(iw-iw/zoom)*0.03':y='(ih-ih/zoom)*0.54':d=174:s=1920x1080:fps=24,setsar=1,drawtext=fontfile='C\\:/Windows/Fonts/georgia.ttf':text='The inner lair':fontsize=58:fontcolor=0xffe5b1:shadowcolor=black:shadowx=2:shadowy=3:box=1:boxborderw=14:boxcolor=black@0.49:x=104:y=809:alpha='min(1\\,min(t*3\\,(7.25-t)*3))',format=yuv420p"
+      },
+      {
+        "key": "Boffer",
+        "start_frame": 3149,
+        "frames": 165,
+        "image": "art/01-32-Boffer.png",
+        "sha256": "cb2ba32f701bd21ff28fe1fc21fba7c9720f54c5220a06e473d8a8c1a913683f",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.65+(-0.6499999999999999)*(0.5-0.5*cos(PI*on/165))':x='(iw-iw/zoom)*0.97':y='(ih-ih/zoom)*0.65':d=165:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bchannel",
+        "start_frame": 3314,
+        "frames": 110,
+        "image": "art/01-33-Bchannel.png",
+        "sha256": "730c05baeebef96b0cd67986086e97a4c7c76930933ab506d86c0216898cf686",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.04+(0.20999999999999996)*(0.5-0.5*cos(PI*on/110))':x='(iw-iw/zoom)*0.75':y='(ih-ih/zoom)*0.48':d=110:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bmemory",
+        "start_frame": 3424,
+        "frames": 89,
+        "image": "art/01-34-Bmemory.png",
+        "sha256": "60767c801657daddebc3eaa2eb1acbe9a139656131a67dddaba1ffdd7f58015c",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.04+(0.22999999999999998)*(0.5-0.5*cos(PI*on/89))':x='(iw-iw/zoom)*0.47':y='(ih-ih/zoom)*0.5':d=89:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Blisten",
+        "start_frame": 3513,
+        "frames": 87,
+        "image": "art/01-35-Blisten.png",
+        "sha256": "7066a646a0103f04d2820b61a454a25547a43e5275e544d748f6b3eb1031f911",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.15+(-0.1399999999999999)*(0.5-0.5*cos(PI*on/87))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.4':d=87:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "m6",
+        "start_frame": 3600,
+        "frames": 101,
+        "image": "art/01-36-m6.png",
+        "sha256": "63084d6fcb182bc7b651b5ccf4144714ebfafc2a4e221dfceaee6069e7a6a194",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.25+(-0.25)*(0.5-0.5*cos(PI*on/101))':x='(iw-iw/zoom)*0.4':y='(ih-ih/zoom)*0.3':d=101:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "x11",
+        "start_frame": 3701,
+        "frames": 95,
+        "image": "art/01-37-x11.png",
+        "sha256": "695f12bd33205e2b99d1117934fedb634e05d2493cddf86cfa41b0d2bd741eb9",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.16+(-0.15999999999999992)*(0.5-0.5*cos(PI*on/95))':x='(iw-iw/zoom)*0.65':y='(ih-ih/zoom)*0.41':d=95:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bscale",
+        "start_frame": 3796,
+        "frames": 89,
+        "image": "art/01-38-Bscale.png",
+        "sha256": "a93df863ced2a7cd3fbc5084d30f91cfc2010b9a6785731363ef370e6ddc19ec",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.1299999999999999)*(0.5-0.5*cos(PI*on/89))':x='(iw-iw/zoom)*0.33':y='(ih-ih/zoom)*0.57':d=89:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Binherit",
+        "start_frame": 3885,
+        "frames": 139,
+        "image": "art/01-39-Binherit.png",
+        "sha256": "1bbaf1deab7c67b9a221b4539037ecac191b63c4427ccfcbe16fdba1d1281d0e",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.19999999999999996)*(0.5-0.5*cos(PI*on/139))':x='(iw-iw/zoom)*0.49':y='(ih-ih/zoom)*0.51':d=139:s=1920x1080:fps=24,setsar=1,fade=t=out:st=5.411666666666667:d=0.34,format=yuv420p"
+      },
+      {
+        "key": "Bway",
+        "start_frame": 4024,
+        "frames": 202,
+        "image": "art/01-40-Bway.png",
+        "sha256": "cfbec27716b238c5bd304aa272efec57bbd0573f31dc864030c5280b83ec1b94",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.02+(0.29000000000000004)*(0.5-0.5*cos(PI*on/202))':x='(iw-iw/zoom)*0.47':y='(ih-ih/zoom)*0.37':d=202:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.35,format=yuv420p"
+      },
+      {
+        "key": "l6",
+        "start_frame": 4226,
+        "frames": 205,
+        "image": "../Show/Art/08-Circle.png",
+        "sha256": "7d5d88316564d0d8183276264fdf441fdc3126a00822a2bd28ce173d2dd9c4cf",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.22+(-0.21999999999999997)*(0.5-0.5*cos(PI*on/205))':x='(iw-iw/zoom)*0.46':y='(ih-ih/zoom)*0.53':d=205:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Blines",
+        "start_frame": 4431,
+        "frames": 184,
+        "image": "art/01-42-Blines.png",
+        "sha256": "6c6b64778f34356aeda7b726ad69bf586570ce23997fd8846d948d1363a0a3a7",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.32000000000000006)*(0.5-0.5*cos(PI*on/184))':x='(iw-iw/zoom)*0.47':y='(ih-ih/zoom)*0.44':d=184:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.26:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "l5",
+        "start_frame": 4615,
+        "frames": 103,
+        "image": "../Show/Art/00-Crossing.png",
+        "sha256": "da7b55c8c6f2074449456956ba11dcf0ea065ef5a904f734c08f1efe74c80361",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.30000000000000004)*(0.5-0.5*cos(PI*on/103))':x='(iw-iw/zoom)*0.49':y='(ih-ih/zoom)*0.5':d=103:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.26:c=0xefe1cf,fade=t=out:st=3.211666666666667:d=1.04,format=yuv420p"
+      }
+    ]
+  },
+  "02-The-Five": {
+    "mix": "audio/02-The-Five.flac",
+    "mix_sha256": "972f66426df2634313f0ea298d90a8483c30edbabbddd2987daaae12cf1dc094",
+    "shots": [
+      {
+        "key": "Five",
+        "start_frame": 0,
+        "frames": 97,
+        "image": "art/02-01-Five.png",
+        "sha256": "6e90eeb51e8efc96b795edee10a4b2081b4cef267ff1245742aa7717b0e80a9d",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.06+(-0.05500000000000016)*(0.5-0.5*cos(PI*on/97))':x='(iw-iw/zoom)*0.48':y='(ih-ih/zoom)*0.43':d=97:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.57,ass=dust/dust0.ass,format=yuv420p"
+      },
+      {
+        "key": "f0",
+        "start_frame": 97,
+        "frames": 193,
+        "image": "art/02-02-f0.png",
+        "sha256": "e04d3ab972ea75aef07aa80aefcaa1a69b8137e9b1fccc014196d50f2f0d887c",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.22999999999999998)*(0.5-0.5*cos(PI*on/193))':x='(iw-iw/zoom)*0.37':y='(ih-ih/zoom)*0.4':d=193:s=1920x1080:fps=24,setsar=1,ass=dust/dust1.ass,format=yuv420p"
+      },
+      {
+        "key": "f1",
+        "start_frame": 290,
+        "frames": 75,
+        "image": "art/02-03-f1.png",
+        "sha256": "3c39143f59e78692c6ec926b62dcd4b5c3c295878cb30e023c49f4980789b8a6",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.2+(-0.17999999999999994)*(0.5-0.5*cos(PI*on/75))':x='(iw-iw/zoom)*0.57':y='(ih-ih/zoom)*0.62':d=75:s=1920x1080:fps=24,setsar=1,ass=dust/dust2.ass,format=yuv420p"
+      },
+      {
+        "key": "Near",
+        "start_frame": 365,
+        "frames": 35,
+        "image": "art/02-04-Near.png",
+        "sha256": "b37f9d04ea80d17ead1222d39a046d5ea1267c2f00081864f1462af10eecd980",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.07299999999999995)*(0.5-0.5*cos(PI*on/35))':x='(iw-iw/zoom)*0.45':y='(ih-ih/zoom)*0.3':d=35:s=1920x1080:fps=24,setsar=1,ass=dust/dust3.ass,format=yuv420p"
+      },
+      {
+        "key": "Bimpact",
+        "start_frame": 400,
+        "frames": 165,
+        "image": "art/02-05-Bimpact.png",
+        "sha256": "b3dff9d5e78d444e60958e01ebbb81f27b3fd9bf4015203e0e007d16cad4c635",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.18+(-0.16999999999999993)*(0.5-0.5*cos(PI*on/165))':x='(iw-iw/zoom)*0.55':y='(ih-ih/zoom)*0.3':d=165:s=1920x1080:fps=24,setsar=1,ass=dust/dust4.ass,format=yuv420p"
+      },
+      {
+        "key": "Bclaw",
+        "start_frame": 565,
+        "frames": 119,
+        "image": "art/02-06-Bclaw.png",
+        "sha256": "794d1bb5d768b31b01273ed2695d72fc0eb0194782b988217a409aa6f4a4e49d",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.24)*(0.5-0.5*cos(PI*on/119))':x='(iw-iw/zoom)*0.34':y='(ih-ih/zoom)*0.53':d=119:s=1920x1080:fps=24,setsar=1,ass=dust/dust5.ass,format=yuv420p"
+      },
+      {
+        "key": "Approach",
+        "start_frame": 684,
+        "frames": 162,
+        "image": "art/02-07-Approach.png",
+        "sha256": "cb4a1344c184ff1820627a4976ff58811123e2b611e9232f94839d652af30047",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.33000000000000007)*(0.5-0.5*cos(PI*on/162))':x='(iw-iw/zoom)*0.76':y='(ih-ih/zoom)*0.16':d=162:s=1920x1080:fps=24,setsar=1,ass=dust/dust8.ass,format=yuv420p"
+      },
+      {
+        "key": "f2",
+        "start_frame": 846,
+        "frames": 99,
+        "image": "art/02-08-f2.png",
+        "sha256": "fa5645843e43bbd76fecb9ded9eb76816ae3a96f83527a84b4eacc27876f1426",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.24)*(0.5-0.5*cos(PI*on/99))':x='(iw-iw/zoom)*0.51':y='(ih-ih/zoom)*0.58':d=99:s=1920x1080:fps=24,setsar=1,ass=dust/dust9.ass,eq=brightness='0.018*t+0.055*sin(t*25)*exp(-abs(4-t)*1.8)':eval=frame,fade=t=out:st=3.97:d=0.135:c=white,format=yuv420p"
+      },
+      {
+        "key": "a2",
+        "start_frame": 945,
+        "frames": 36,
+        "image": "../Show/Art/01-Storm.png",
+        "sha256": "3bdd5f04d920fee9261a5e5e3c772498981952869b50765fba65059d08ed48da",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.11+(-0.1100000000000001)*(0.5-0.5*cos(PI*on/36))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.43':d=36:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.21:c=white,eq=brightness='0.15*exp(-abs(t-.29)*14)':eval=frame,format=yuv420p"
+      },
+      {
+        "key": "f3",
+        "start_frame": 981,
+        "frames": 47,
+        "image": "art/02-10-f3.png",
+        "sha256": "29c0ab9d1d8dab44223e4a8848cfda6946d70ca61eb9000b2c0c96eecfd05767",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.02+(0.31000000000000005)*(0.5-0.5*cos(PI*on/47))':x='(iw-iw/zoom)*0.46':y='(ih-ih/zoom)*0.53':d=47:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.15:c=white,fade=t=out:st=1.28:d=0.64:c=0xb0b9cc,format=yuv420p"
+      },
+      {
+        "key": "f8",
+        "start_frame": 1028,
+        "frames": 158,
+        "image": "art/02-11-f8.png",
+        "sha256": "a74d92e84a71565c68bf6de3fbd7efa38f770e7768adf49ac908f6ff96a03cd7",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.095+(-0.09000000000000008)*(0.5-0.5*cos(PI*on/158))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.46':d=158:s=1920x1080:fps=24,setsar=1,ass=dust/dust12.ass,fade=t=in:d=0.85:c=0xb0b9cc,format=yuv420p"
+      },
+      {
+        "key": "f4",
+        "start_frame": 1186,
+        "frames": 73,
+        "image": "art/02-12-f4.png",
+        "sha256": "29ad3ff7d4d91dcf698670c062e78d7cfd768adc539331ee639769ea9c257076",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.15+(-0.1399999999999999)*(0.5-0.5*cos(PI*on/73))':x='(iw-iw/zoom)*0.4':y='(ih-ih/zoom)*0.7':d=73:s=1920x1080:fps=24,setsar=1,ass=dust/dust13.ass,format=yuv420p"
+      },
+      {
+        "key": "f5",
+        "start_frame": 1259,
+        "frames": 128,
+        "image": "art/02-13-f5.png",
+        "sha256": "15f2d5123f0297acfe13461a2bf9952e427ab69fd7e50dfb4595f33898acffa4",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.005+(0.1030000000000002)*(0.5-0.5*cos(PI*on/128))':x='(iw-iw/zoom)*0.32':y='(ih-ih/zoom)*0.32':d=128:s=1920x1080:fps=24,setsar=1,ass=dust/dust14.ass,format=yuv420p"
+      },
+      {
+        "key": "Four",
+        "start_frame": 1387,
+        "frames": 83,
+        "image": "art/02-14-Four.png",
+        "sha256": "4c1acbd9a4f73a44d8ce59ce8c0649e40ebf7251538882ce0e430fc7bc6d1e5d",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.06+(-0.05700000000000016)*(0.5-0.5*cos(PI*on/83))':x='(iw-iw/zoom)*0.46':y='(ih-ih/zoom)*0.3':d=83:s=1920x1080:fps=24,setsar=1,ass=dust/dust15.ass,format=yuv420p"
+      },
+      {
+        "key": "Bwarning",
+        "start_frame": 1470,
+        "frames": 166,
+        "image": "art/02-15-Bwarning.png",
+        "sha256": "cde156ecbbdf5569a7761d61d2b5cf07c749abde341fa53fab29d727ac7f4a45",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.14+(-0.1399999999999999)*(0.5-0.5*cos(PI*on/166))':x='(iw-iw/zoom)*0.59':y='(ih-ih/zoom)*0.36':d=166:s=1920x1080:fps=24,setsar=1,ass=dust/dust16.ass,format=yuv420p"
+      },
+      {
+        "key": "Floyd",
+        "start_frame": 1636,
+        "frames": 66,
+        "image": "art/02-16-Floyd.png",
+        "sha256": "6940b8b3a302ddd7dbda4dc55652642b80b8640f5ee0df45f9053d50f311ed47",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.007+(0.06300000000000017)*(0.5-0.5*cos(PI*on/66))':x='(iw-iw/zoom)*0.37':y='(ih-ih/zoom)*0.26':d=66:s=1920x1080:fps=24,setsar=1,ass=dust/dust17.ass,format=yuv420p"
+      },
+      {
+        "key": "Bfold",
+        "start_frame": 1702,
+        "frames": 63,
+        "image": "art/02-17-Bfold.png",
+        "sha256": "29bb2faff82e82a12fa7202c50f37606d5d0c197814366da8890c5ed3a498c41",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.16+(-0.1479999999999999)*(0.5-0.5*cos(PI*on/63))':x='(iw-iw/zoom)*0.53':y='(ih-ih/zoom)*0.47':d=63:s=1920x1080:fps=24,setsar=1,ass=dust/dust18.ass,format=yuv420p"
+      },
+      {
+        "key": "a1",
+        "start_frame": 1765,
+        "frames": 140,
+        "image": "../Show/Art/01-Bow.png",
+        "sha256": "1ad75e56f5d8b5ed2c6b803147953a92491074d94ead6932b41d04162e6adf68",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.19+(-0.18799999999999994)*(0.5-0.5*cos(PI*on/140))':x='(iw-iw/zoom)*0.65':y='(ih-ih/zoom)*0.67':d=140:s=1920x1080:fps=24,setsar=1,ass=dust/dust19.ass,format=yuv420p"
+      },
+      {
+        "key": "f7",
+        "start_frame": 1905,
+        "frames": 107,
+        "image": "art/02-19-f7.png",
+        "sha256": "5eb491ed2c0ab5dac04f795a3d3333c2fde39b53eb6bce368485001fb77b595a",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.005+(0.08500000000000019)*(0.5-0.5*cos(PI*on/107))':x='(iw-iw/zoom)*0.69':y='(ih-ih/zoom)*0.33':d=107:s=1920x1080:fps=24,setsar=1,ass=dust/dust20.ass,format=yuv420p"
+      },
+      {
+        "key": "Hand",
+        "start_frame": 2012,
+        "frames": 164,
+        "image": "../Show/Art/Hand.png",
+        "sha256": "4557d787e142ee36964daa7327369c49ab3700c3bd15b2e3eb2f89155243f741",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.09000000000000008)*(0.5-0.5*cos(PI*on/164))':x='(iw-iw/zoom)*0.55':y='(ih-ih/zoom)*0.46':d=164:s=1920x1080:fps=24,setsar=1,ass=dust/dust21.ass,fade=t=out:st=5.333333333333333:d=1.47,format=yuv420p"
+      }
+    ]
+  },
+  "03-The-Intrusion": {
+    "mix": "audio/03-The-Intrusion.flac",
+    "mix_sha256": "65c31c1265db50a3da147fe4db8ec35340b1f0194d8145398d71d84a6865cd75",
+    "shots": [
+      {
+        "key": "Spell",
+        "start_frame": 0,
+        "frames": 170,
+        "image": "art/03-01-Spell.png",
+        "sha256": "38d4804c35779fa86001e10345cbc95064b229712be66e32fdde337dc26be3a8",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.28)*(0.5-0.5*cos(PI*on/170))':x='(iw-iw/zoom)*0.56':y='(ih-ih/zoom)*0.57':d=170:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.57,format=yuv420p"
+      },
+      {
+        "key": "Bstep",
+        "start_frame": 170,
+        "frames": 56,
+        "image": "art/03-02-Bstep.png",
+        "sha256": "d83bad2062bd1113511ae083c2223c454714dd40d331fdb9a875650c1c04f531",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.1200000000000001)*(0.5-0.5*cos(PI*on/56))':x='(iw-iw/zoom)*0.51':y='(ih-ih/zoom)*0.5':d=56:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Fist",
+        "start_frame": 226,
+        "frames": 49,
+        "image": "art/03-03-Fist.png",
+        "sha256": "f2982c253934bc1557339b46f7ad3b74fbea937449a94eb66268a4574579d02e",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.21+(0.20999999999999996)*(0.5-0.5*cos(PI*on/49))':x='(iw-iw/zoom)*0.54':y='(ih-ih/zoom)*0.57':d=49:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "watcher",
+        "start_frame": 275,
+        "frames": 91,
+        "image": "../Show/Art/watcher.png",
+        "sha256": "90018c0f157812ba7667ec0a19da669a0d5156f7e52a786191d89745733935f7",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.19+(-0.1499999999999999)*(0.5-0.5*cos(PI*on/91))':x='(iw-iw/zoom)*0.53':y='(ih-ih/zoom)*0.42':d=91:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.26:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "Bcave",
+        "start_frame": 366,
+        "frames": 90,
+        "image": "art/03-05-Bcave.png",
+        "sha256": "79d39ab609780ac64c8ccf8f392e56aeb1717c9c16432980e1b56b28a05d1725",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.2+(-0.17999999999999994)*(0.5-0.5*cos(PI*on/90))':x='(iw-iw/zoom)*0.31':y='(ih-ih/zoom)*0.68':d=90:s=1920x1080:fps=24,setsar=1,fade=t=out:st=3.37:d=0.34,fade=t=in:d=0.26:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "Bstone",
+        "start_frame": 456,
+        "frames": 68,
+        "image": "art/03-06-Bstone.png",
+        "sha256": "e9ed0dcfd3fd9c8e1a8db9b220e40246e344a90c2c896bd838e654468a8509dd",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.29+(-0.28)*(0.5-0.5*cos(PI*on/68))':x='(iw-iw/zoom)*0.38':y='(ih-ih/zoom)*0.9':d=68:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.35,format=yuv420p"
+      },
+      {
+        "key": "Failed",
+        "start_frame": 524,
+        "frames": 154,
+        "image": "art/03-07-Failed.png",
+        "sha256": "4caf05915fe034a389e68a2673067980b8e430b79a83830da2a01ba9eb172dba",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.43+(-0.41999999999999993)*(0.5-0.5*cos(PI*on/154))':x='(iw-iw/zoom)*0.45':y='(ih-ih/zoom)*0.63':d=154:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bplea",
+        "start_frame": 678,
+        "frames": 170,
+        "image": "art/03-08-Bplea.png",
+        "sha256": "d28ab45ef24be608555400f2ac4f154a52e312db49edfc98d5bbefffe711a2c4",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.1299999999999999)*(0.5-0.5*cos(PI*on/170))':x='(iw-iw/zoom)*0.47':y='(ih-ih/zoom)*0.38':d=170:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      }
+    ]
+  },
+  "04-The-Wreck": {
+    "mix": "audio/04-The-Wreck.flac",
+    "mix_sha256": "b233d7cdf0b00b2c5ab3f181a97b208f4a665e049b1b579ee9c56e702894b8a6",
+    "shots": [
+      {
+        "key": "a8",
+        "start_frame": 0,
+        "frames": 160,
+        "image": "../Show/Art/05-Wreck.png",
+        "sha256": "0af95191d2e4307297e6a1bce09d08a59d1ec637dbe6f98672e735bf8ac58907",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.68+(-0.6799999999999999)*(0.5-0.5*cos(PI*on/160))':x='(iw-iw/zoom)*0.19':y='(ih-ih/zoom)*0.95':d=160:s=1920x1080:fps=24,setsar=1,drawtext=fontfile='C\\:/Windows/Fonts/georgia.ttf':text='The Compass Rose':fontsize=58:fontcolor=0xffe5b1:shadowcolor=black:shadowx=2:shadowy=3:box=1:boxborderw=14:boxcolor=black@0.49:x=104:y=809:alpha='min(1\\,min(t*3\\,(6.666666666666667-t)*3))',fade=t=in:d=0.57,format=yuv420p"
+      },
+      {
+        "key": "Bfallen",
+        "start_frame": 160,
+        "frames": 71,
+        "image": "art/04-02-Bfallen.png",
+        "sha256": "28a7e7de11cb11a19be191bacf218f50a5fd342f6923415df87477045d06453b",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.1499999999999999)*(0.5-0.5*cos(PI*on/71))':x='(iw-iw/zoom)*0.62':y='(ih-ih/zoom)*0.43':d=71:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Charm",
+        "start_frame": 231,
+        "frames": 92,
+        "image": "art/04-03-Charm.png",
+        "sha256": "ba25051aa2a81acc7740a7ece2909414ad35960b2a470b67193e5247d03f1fca",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.14+(-0.1299999999999999)*(0.5-0.5*cos(PI*on/92))':x='(iw-iw/zoom)*0.53':y='(ih-ih/zoom)*0.36':d=92:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bstrike",
+        "start_frame": 323,
+        "frames": 50,
+        "image": "art/04-04-Bstrike.png",
+        "sha256": "d384bada37f898bfa10059b54274950f385374994c21b705ec53e03674324656",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.08000000000000007)*(0.5-0.5*cos(PI*on/50))':x='(iw-iw/zoom)*0.56':y='(ih-ih/zoom)*0.42':d=50:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Rescue",
+        "start_frame": 373,
+        "frames": 96,
+        "image": "art/04-05-Rescue.png",
+        "sha256": "152c2ea07c9c025ead04022609c2ec70ff31e0ae651ee54fed8816c5f6a48e41",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.14+(-0.1299999999999999)*(0.5-0.5*cos(PI*on/96))':x='(iw-iw/zoom)*0.52':y='(ih-ih/zoom)*0.53':d=96:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Bwave",
+        "start_frame": 469,
+        "frames": 74,
+        "image": "art/04-06-Bwave.png",
+        "sha256": "3f142713352513380055d7861ac82442520625f65b4143f7a7f0ecad81e977b6",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.24)*(0.5-0.5*cos(PI*on/74))':x='(iw-iw/zoom)*0.66':y='(ih-ih/zoom)*0.38':d=74:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.26:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "Echoes",
+        "start_frame": 543,
+        "frames": 138,
+        "image": "art/04-07-Echoes.png",
+        "sha256": "ea944f6bd20aa60af2d7de7fb650961944812f2006ba87d242ac7278314e97a3",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.17+(-0.16500000000000004)*(0.5-0.5*cos(PI*on/138))':x='(iw-iw/zoom)*0.46':y='(ih-ih/zoom)*0.38':d=138:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "deck",
+        "start_frame": 681,
+        "frames": 89,
+        "image": "../Show/Art/deck.png",
+        "sha256": "30a710a7e834eb74c49891526673fcce45e1b145aa67bd7ccc57033c581594fc",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.1499999999999999)*(0.5-0.5*cos(PI*on/89))':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.6':d=89:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      }
+    ]
+  },
+  "05-The-Brothers": {
+    "mix": "audio/05-The-Brothers.flac",
+    "mix_sha256": "3e88b9b6b747e80207ea1d909b9db6638d0a067be12356eb32545f994d7e1c4e",
+    "shots": [
+      {
+        "key": "Ruins",
+        "start_frame": 0,
+        "frames": 175,
+        "image": "art/05-01-Ruins.png",
+        "sha256": "1d779ff64997f9720afad13038cecf67a905a97408cb311f4b3f198dabe91887",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.02+(0.18999999999999995)*(0.5-0.5*cos(PI*on/175))':x='(iw-iw/zoom)*0.38':y='(ih-ih/zoom)*0.34':d=175:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.57,format=yuv420p"
+      },
+      {
+        "key": "Breturn",
+        "start_frame": 175,
+        "frames": 84,
+        "image": "art/05-02-Breturn.png",
+        "sha256": "ab473e31cd6f9bd54f895f257808a7f0c396cddcf43379023813c7f1729eeb57",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.04+(0.15999999999999992)*(0.5-0.5*cos(PI*on/84))':x='(iw-iw/zoom)*0.66':y='(ih-ih/zoom)*0.51':d=84:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.26:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "Bbreath",
+        "start_frame": 259,
+        "frames": 120,
+        "image": "art/05-03-Bbreath.png",
+        "sha256": "49d17a1910c0adca6be080fd8435a7a6e668fefde675ae284c1936c74a53e19f",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.25)*(0.5-0.5*cos(PI*on/120))':x='(iw-iw/zoom)*0.52':y='(ih-ih/zoom)*0.47':d=120:s=1920x1080:fps=24,setsar=1,fade=t=out:st=4.62:d=0.34,fade=t=in:d=0.26:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "Bawake",
+        "start_frame": 379,
+        "frames": 85,
+        "image": "art/05-04-Bawake.png",
+        "sha256": "b06a0d4f36ed8e977f84ca2a6ae1384da936117cf88f524593659e4255543934",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.15999999999999992)*(0.5-0.5*cos(PI*on/85))':x='(iw-iw/zoom)*0.61':y='(ih-ih/zoom)*0.38':d=85:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.35,format=yuv420p"
+      }
+    ]
+  },
+  "06-The-Door": {
+    "mix": "audio/06-The-Door.flac",
+    "mix_sha256": "6da0e153349d028312cb9c4a1dfc5433783dfc633ef0795948588a6ccf2710d2",
+    "shots": [
+      {
+        "key": "ocean",
+        "start_frame": 0,
+        "frames": 198,
+        "image": "../Show/Art/ocean.png",
+        "sha256": "99857b31a405305d8a934e6e7bf3870ff8491a40cd1b01ab6880ebf4f33bfe5f",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.52)*(0.5-0.5*cos(PI*on/198))':x='(iw-iw/zoom)*0.51':y='(ih-ih/zoom)*0.99':d=198:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.57,format=yuv420p"
+      },
+      {
+        "key": "Bbrace",
+        "start_frame": 198,
+        "frames": 174,
+        "image": "art/06-02-Bbrace.png",
+        "sha256": "bd466e057e2c4396f6f5a19837418972f72bb90f7fdc58a91fad8cf92f33d7ec",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.01+(0.17999999999999994)*(0.5-0.5*cos(PI*on/174))':x='(iw-iw/zoom)*0.54':y='(ih-ih/zoom)*0.58':d=174:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Turn",
+        "start_frame": 372,
+        "frames": 145,
+        "image": "art/06-03-Turn.png",
+        "sha256": "9f51c7e9d07acb08b2df00a5382717a1454d17506db489e1a1e90d4525ac3f88",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1+(0.27)*(0.5-0.5*cos(PI*on/145))':x='(iw-iw/zoom)*0.52':y='(ih-ih/zoom)*0.37':d=145:s=1920x1080:fps=24,setsar=1,format=yuv420p"
+      },
+      {
+        "key": "Release",
+        "start_frame": 517,
+        "frames": 125,
+        "image": "art/06-04-Release.png",
+        "sha256": "7ca5313f21665631fa8628ca151522cfd402e7e6ce032e0653ecf169a39f65e9",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.22+(-0.21500000000000008)*(0.5-0.5*cos(PI*on/125))':x='(iw-iw/zoom)*0.4':y='(ih-ih/zoom)*0.39':d=125:s=1920x1080:fps=24,setsar=1,fade=t=out:st=3.55:d=1.6:c=0xefe1cf,format=yuv420p"
+      },
+      {
+        "key": "Bvoid",
+        "start_frame": 642,
+        "frames": 121,
+        "image": "art/06-05-Bvoid.png",
+        "sha256": "8bfac8ce3382dbe019dfadc484446b14bb1c1fbe6baa87e3117f91d642ee9352",
+        "filter": "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1,format=yuv444p,zoompan=z='1.37+(-0.30000000000000004)*(0.5-0.5*cos(PI*on/121))':x='(iw-iw/zoom)*0.47':y='(ih-ih/zoom)*0.49':d=121:s=1920x1080:fps=24,setsar=1,fade=t=in:d=0.26:c=0xefe1cf,fade=t=out:st=1.85:d=0.97,format=yuv420p"
+      }
+    ]
+  }
+}

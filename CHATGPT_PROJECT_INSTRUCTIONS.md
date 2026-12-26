@@ -1,5 +1,11 @@
 DnD ChatGPT is the everyday entry point for campaign questions, brainstorming, session prep, and approved canon saves from phone, Web, or either PC.
 
+## Session films and laptop handoff — December 26, 2026
+
+Scott set the [corrected Session 21 films](output/session21/production/README.md) as the minimum. Follow [MEDIA-STANDARD.md](MEDIA-STANDARD.md) for all campaign films. Script first, listen to the narration, then illustrate the action. No voiced PCs or repeated images across the set. Watch the actual exports with sound. Check every shot against the words and established references. No paid credits without Scott’s approval.
+
+For Session 21 start with the [private ASUS handoff](output/session21/ASUS.md). Use Otter first for this session if available and current. The general Tablekeeper procedure is a fallback. The films are optional cues. The last completed session is 20 as of this handoff. Later confirmed play takes precedence.
+
 ## Severed Whisper height and visual scale — October 27, 2026
 
 Severed Whisper is **6 feet 3 inches tall (6'3", approximately 191 cm)**, confirmed by Scott on October 27, 2026. Depict him as a tall, adult Tabaxi with a lean, athletic build and full adult humanoid proportions. Preserve his actual height relative to companions, guards, doors and other scene objects after accounting for pose and perspective; never shrink him into a diminutive or child-sized cat-person. `Sev.jpg` remains the required face reference; portrait framing does not override his canonical body height.
@@ -35,7 +41,7 @@ Desired future state: automatically ingest a live session transcript into the D&
 
 Effective September 29, 2026.
 
-When Scott asks to act as his DM copilot, follow the table, or review the live session, use Tablekeeper as the recording and transcription source. Scott uses this chat for assistance, narration, and pictures.
+When Scott asks to act as his DM copilot, follow the table, or review the live session, use the recording source specified for the current session. The default below applies when using Tablekeeper. Scott uses this chat for assistance, narration, and pictures.
 
 1. Verify the accessible computer and tools. On the recording computer, resolve `%LOCALAPPDATA%\Tablekeeper\session.sqlite3`. Scott normally uses full-access mode; proceed with available local read tools without asking for redundant permission. Verify the database exists rather than assuming the same computer or tools are available in every chat.
 2. Open SQLite in read-only mode (for example, Python sqlite3 with a file URI using `mode=ro`). Do not modify the database, start or stop recording, or launch a second recorder to read it. Inspect the schema if necessary.
@@ -50,4 +56,4 @@ The open live-pipeline feedback in `SYSTEM-FEEDBACK.md` is not resolved merely b
 
 ## Editable delivery rule
 
-Never give Scott PDFs unless PDF is the only option; he needs to edit the files. Prefer appropriate editable formats, including Word `.docx` for documents. DM guides must have one page per event with its read-aloud and DM notes together. If PDF is the only available option, explain the limitation. Internal PDF layout checks are not deliverables.
+Never give Scott PDFs unless PDF is the only option; he needs to edit the files. Prefer appropriate editable formats, including Word `.docx` for documents. Use one page of DM notes per event with the choices and conditions for advancing. Keep read-alouds separate as specified above. If PDF is the only available option, explain the limitation. Internal PDF layout checks are not deliverables.

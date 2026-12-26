@@ -2,6 +2,8 @@
 
 ## Session 21 — The Day the Wizard Was Afraid (approved December 26, 2026)
 
+**[ASUS private DM handoff](output/session21/ASUS.md)** · [Get the complete offline kit](output/session21/Get-Session21.py) · [Approved film standard](MEDIA-STANDARD.md). Use Otter first if current. The older guest plan below was never played.
+
 **Scott’s approved 5E plan, still unplayed.** Start at the [Session 20 threshold](output/session20/07-Closing-Meditation-Threshold.txt). No guest sessions occurred. This replaces the earlier guest handoff and the old “Under the foundations” slot for this night. Keep Greenest available without requiring a return or perfect recall. The five home characters start at level 2. Their bodies and gear remain in Lennithon’s lair under guard. Preserve the resource and custody uncertainties below.
 
 **Aim for about 110 minutes plus a ten-minute cushion.** Give the players a chance to remember through play. Show or describe the original moment before the vision changes it. Never test the players on old details. Choices in the vision cannot silently rewrite their past.
@@ -20,7 +22,7 @@
 
 [Session 21 kit and Roll20 layout](output/session21/README.md) • [Five editable event sheets](output/session21/DM/Session21-Table.docx) • [Recap transcript](output/session21/Show/01-Previously.txt). Six illustrated films, matching sound and captions, the offline player and 15 Roll20 pages are prepared. Use the later clips only when play fits. Give the players their own voices. No live transcript connection is assumed.
 
-**Private ASUS handoff.** Use the [live DM checklist and Drive folder](output/session21/README.md#asus-private-dm-chat). The latest recap is the 3:17 Narrator A edit. The party carried Mek home. Minn spoke the three words. Start with the Session 20 threshold, verify Otter freshness on demand and keep Session 21 unplayed until the table acts.
+**Private ASUS handoff.** Use the [live DM checklist and Drive folder](output/session21/README.md#asus-private-dm-chat). Use the approved 3:17 Narrator A edit with the square stone plate beside the crystal at 1:05. The party carried Mek home. Minn spoke the three words. Start with the Session 20 threshold, verify Otter freshness on demand and keep Session 21 unplayed until the table acts.
 
 * **Opening.** Run the recap as everyone settles. In *The Five*, Lennithon destroys a keep-sized rock with lightning before bowing to the wizard. Stop at the offered hand for Andy. Let the party test the wizard’s control, then ask a player to freeze a detail in camp. Wait for a response to the moving kobold before *The Intrusion*.
 * **Stakes.** Start with three flames. One can be lost at each of the floor, tunnel and wreck. Each remaining flame buys an answer the wizard knows, a message or a preserved clue. Zero still allows passage. Wounds, spent resources and death are real. Use normal death saves. Lennithon could restore someone later, with no guarantee.
@@ -30,7 +32,7 @@
 
 ## Return from the break — December 26, 2026
 
-Scott confirms no guest adventure was played. The November handoff below remains unused preparation. All five crossed the threshold in Session 20. No destination, wizard contact, home-world interval, recovery, reward, level gain or return is established. The scale and form of the vision remain undecided.
+Scott confirms no guest adventure was played. The November handoff below remains unused preparation. All five crossed the threshold in Session 20. No destination, wizard contact, home-world interval, recovery, reward, level gain or return is established. The later approved plan above sets the form of the vision. Its outcome remains open.
 
 Invite player input on [purpose, identity and agency](11-CAMPAIGN-STRUCTURE.md) early, before committing to the next arc. Ask how much of that theme they want and which personal questions interest them. Keep the DM explanation and antagonist private. No player agreement has yet been reported. The table need not reconstruct the Session 19 name confusion or remember every unfinished Greenest lead to participate. Preserve the actual unresolved state.
 

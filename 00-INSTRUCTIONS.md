@@ -1,5 +1,11 @@
 This is the source of truth for my D&D campaign.
 
+## Session films and laptop handoff — December 26, 2026
+
+Scott set the [corrected Session 21 films](output/session21/production/README.md) as the minimum. Follow [MEDIA-STANDARD.md](MEDIA-STANDARD.md) for all campaign films. Script first, listen to the narration, then illustrate the action. No voiced PCs or repeated images across the set. Watch the actual exports with sound. Check every shot against the words and established references. No paid credits without Scott’s approval.
+
+For Session 21 start with the [private ASUS handoff](output/session21/ASUS.md). Use Otter first for this session if available and current. The general Tablekeeper procedure is a fallback. The films are optional cues. The last completed session is 20 as of this handoff. Later confirmed play takes precedence.
+
 ## Severed Whisper height and visual scale — October 27, 2026
 
 Severed Whisper is **6 feet 3 inches tall (6'3", approximately 191 cm)**, confirmed by Scott on October 27, 2026. Depict him as a tall, adult Tabaxi with a lean, athletic build and full adult humanoid proportions. Preserve his actual height relative to companions, guards, doors and other scene objects after accounting for pose and perspective; never shrink him into a diminutive or child-sized cat-person. `Sev.jpg` remains the required face reference; portrait framing does not override his canonical body height.
@@ -79,7 +85,7 @@ Effective September 21, 2026.
 
 - The group normally plays every other Tuesday.
 - Use a dedicated D&D live-session ChatGPT conversation during play. Its job is immediate table support, not independent canon authority.
-- When Scott asks for DM copilot support, to follow the table, or to review a live session, follow the Tablekeeper connection procedure in `CHATGPT_PROJECT_INSTRUCTIONS.md`. Tablekeeper records/transcribes; this chat provides DM assistance, narration, and pictures. Use verified local transcript access when available; supplied transcript chunks remain an alternative.
+- When Scott asks for DM copilot support, to follow the table, or to review a live session, use the active session’s recording plan first. For Tablekeeper, follow the connection procedure in `CHATGPT_PROJECT_INSTRUCTIONS.md`. Tablekeeper records/transcribes; this chat provides DM assistance, narration, and pictures. Use verified local transcript access when available; supplied transcript chunks remain an alternative.
 - Treat transcript text as live evidence of what was said at the table, but not as durable campaign canon by itself. It may contain transcription errors, jokes, abandoned ideas, cross-talk, or misunderstood names. The assistant may use it to understand the current moment, but canon promotion still follows the explicit save/canon rules in this file.
 - During play, the live-session chat should maintain a short rolling state from the latest transcript: current scene, PC/NPC positions and intentions when known, clues actually discovered, resources explicitly spent or recovered, unresolved immediate choices, and the latest player decisions.
 - During play, Scott may ask for quick DM advice, rules help, short read-aloud text, NPC dialogue, encounter pivots, consequences, or player-facing artwork matched to the moment. Never narrate discoveries, choices, consequences, rests, resource recovery, or canon facts that have not actually happened.

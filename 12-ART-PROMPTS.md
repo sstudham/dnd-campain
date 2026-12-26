@@ -1,5 +1,9 @@
 # Art Prompts
 
+## Approved film reference — December 26, 2026
+
+Use the [minimum film standard](MEDIA-STANDARD.md) and [Session 21 reference](output/session21/production/README.md). See the [88 illustrated cues](output/session21/production/SHOTS.md) and [working prompts](output/session21/production/PROMPTS.md). Keep identity, anatomy and object shape consistent in fresh scenes. The [square charcoal control plate](output/session17/S17_00_Intro_Corrected.png) has brass inlay. Use the [observatory pose](Session%2015%20D5%20Puzzle%20Rift%20Climax%20FINAL.png) for Pat-Benatar’s gold-copper scale. The party carried Mek on Minn’s request. Only the unplayed vision offers a living Mek. Production choices never establish a new character trait or event. Prior service names are historical references, without authorization to spend credits.
+
 ## Session 20 approved live visuals and voice continuity — November 3, 2026
 
 [Session 20 asset index](output/session20/README.md) preserves the corrected north-path group, party supporting the frail Wayfarer with dead guard behind, seven-person meditation circle including human-form Lennithon, and abstract closing threshold. Scott approved these with the Session 20 canon save. They are visual references to played scenes; written facts control incidental props, candle counts, heraldry, exact architecture and NPC appearance. Human-form Lennithon is not thereby related to Pat-Benatar.

@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Dust,Arial,20,&H00BCDEFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.06,Dust,,0,0,0,,{\move(1929,316,1824,1078)\fs15\blur1.7\alpha&H9C&\fad(550,620)}•
+Dialogue: 0,0:00:01.23,0:00:05.57,Dust,,0,0,0,,{\move(1707,731,1559,978)\fs8\blur0.9\alpha&H46&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:03.46,Dust,,0,0,0,,{\move(1162,891,997,1113)\fs14\blur1.6\alpha&H6B&\fad(550,620)}•
+Dialogue: 0,0:00:02.05,0:00:04.96,Dust,,0,0,0,,{\move(1337,989,1218,1589)\fs7\blur0.8\alpha&H9F&\fad(550,620)}•
+Dialogue: 0,0:00:00.00,0:00:02.98,Dust,,0,0,0,,{\move(1936,1031,1875,1730)\fs6\blur0.7\alpha&H54&\fad(550,620)}•
+Dialogue: 0,0:00:00.31,0:00:03.13,Dust,,0,0,0,,{\move(417,697,304,1278)\fs16\blur1.8\alpha&H46&\fad(550,620)}•
+Dialogue: 0,0:00:01.94,0:00:05.32,Dust,,0,0,0,,{\move(76,376,-84,559)\fs19\blur2.1\alpha&H94&\fad(550,620)}•
+Dialogue: 0,0:00:00.66,0:00:05.31,Dust,,0,0,0,,{\move(1020,843,966,1091)\fs12\blur1.3\alpha&H61&\fad(550,620)}•
+Dialogue: 0,0:00:02.10,0:00:04.80,Dust,,0,0,0,,{\move(1563,832,1389,1095)\fs11\blur1.2\alpha&H5B&\fad(550,620)}•
