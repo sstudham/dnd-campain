@@ -80,7 +80,7 @@ The trail led north. Severed Whisper went ahead.
 
 21
 00:01:04,629 --> 00:01:07,138
-You carried the crystal and a metal plate.
+You carried the crystal and a plate.
 
 22
 00:01:07,152 --> 00:01:10,950

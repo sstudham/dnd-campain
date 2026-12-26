@@ -38,7 +38,7 @@
 
 01:01   Narrator   The trail led north. Severed Whisper went ahead.
 
-01:04   Narrator   You carried the crystal and a metal plate.
+01:04   Narrator   You carried the crystal and a plate.
 
 01:07   Narrator   Deep in the mountain, a fire burned beneath a tank of water.
 

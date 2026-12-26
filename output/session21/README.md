@@ -4,7 +4,7 @@
 
 ## ASUS private DM chat
 
-[Current Drive folder with six MP4s and the Word guide](https://drive.google.com/drive/folders/1SbmPtTZbI2rYNM5WbVRzKt0MEiQJjAaB). Use the **3:17 recap** to identify the Narrator A cut. This folder includes spoilers. Keep the DM screen private and show only the selected film or player view. Download before play.
+[Current Drive folder with six MP4s and the Word guide](https://drive.google.com/drive/folders/1SbmPtTZbI2rYNM5WbVRzKt0MEiQJjAaB). In the current **3:17 recap**, the open bag at 1:04 shows a square stone tile beside the pink crystal. This folder includes spoilers. Keep the DM screen private and show only the selected film or player view. Download before play.
 
 **Where to start.** Read the live project instructions, [Session 20](../../09-SESSION-LOG.md), [prep](../../10-NEXT-SESSION-PREP.md) and [DM canon](../../01-CURRENT-CANON.md). No guest session happened. The five crossed the threshold in meditation. Their bodies are still in Lennithon’s lair with the human-form dragon, the Wayfarer and four guards. Check the original resources and custody of the plate and crystal. Wait for Scott to say play has started. Never imply a planned cue already happened.
 
@@ -14,9 +14,11 @@
 
 **Continuity.** The party carried Mek home to Dragon’s Rest. Minn said “He came home.” Only the later vision shows Mek waking. A specific bearer is not established by the art.
 
+**Visual references.** The control plate is a square of dark stone with brass inlay. The [Session 17 picture](../session17/S17_00_Intro_Corrected.png) guides its appearance. Its exact size remains unresolved. Pat-Benatar’s gold-copper scale rests at her chest as in the [Session 15 observatory picture](../../Session%2015%20D5%20Puzzle%20Rift%20Climax%20FINAL.png). Her right hand in the film is a staging choice. Keep the [item record](../../05-ITEMS.md) authoritative for the mark and its meaning. Use each illustration once across the six films.
+
 ## Running the kit
 
-The complete [PC2 table folder](<file:///C:/Users/studh/DnD-Work/output/Session21/Narrator%20A/>) is ready to play on DESKTOP-Q2Q740E. From a fresh Git download, run `python restore.py` in this folder once. It joins the two large recap parts, verifies all 46 files and reconstructs the original **Session21-Table-Kit.zip** byte for byte. No network or additional Python packages required. Keep the files together and open **Show/Start.html** locally in Chrome. Print the Word guide single-sided. Keep the GM view private.
+The complete [PC2 table folder](<file:///C:/Users/studh/DnD-Work/output/Session21/Continuity/>) is ready to play on DESKTOP-Q2Q740E. From a fresh Git download, run `python restore.py` in this folder once. It joins the two large recap parts, verifies all 46 files and reconstructs the original **Session21-Table-Kit.zip** byte for byte. No network or additional Python packages required. Keep the files together and open **Show/Start.html** locally in Chrome. Print the Word guide single-sided. Keep the GM view private.
 
 The films use illustrated stills, camera moves, sound effects and the quicker Narrator A edit with the existing wizard and visitor performances. Each MP4 has a matching MP3, SRT and timestamped TXT file in [Show](Show). The player characters have no spoken dialogue. Match the action to the spoken line, using the character portraits only as visual references. Written history takes precedence over art, shorthand and recap compression. These films are optional cues. Skip a clip if it would contradict play.
 
