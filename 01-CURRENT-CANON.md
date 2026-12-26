@@ -12,6 +12,8 @@ Scott approved this foundation after Session 20. It supersedes earlier labels ca
 
 **Acererak** discovered the awakening and seeks to integrate himself into the Concordance, becoming the Invariant, the one inescapable law of existence. See [his motives](03-NPCS.md). His ambition and the Concordance's own agency are distinct. Neither his success nor the party's ultimate answer is fixed.
 
+**Other lives, other worlds (DM only).** Every possible outcome exists somewhere. The awakened Concordance can move people between realities. Travelers and their counterparts can coexist. Crossing does not erase anyone or revise the history of the world left behind. Mek died in the party’s world. Somewhere else he lived, and his life there does not depend on the party staying. The [Session 21 choice](10-NEXT-SESSION-PREP.md) remains unplayed. What makes this particular world worth fighting for is a question for the players.
+
 **Continuity.** The monastery contact and the dragons still lack the cause. Frulam's Cult of the Dragon, the One God movement and Lennithon retain separate motives. The first worshiping stone's destination remains unknown. Stormwreck's rescue still mattered. Greenest's foundation damage still has its local cause. Shared patterns do not establish that every stone or structure has the same function or maker. See [open questions](07-MYSTERIES-AND-HOOKS.md) and [campaign direction](11-CAMPAIGN-STRUCTURE.md).
 
 ## Current position — Session 20 completed November 3, 2026

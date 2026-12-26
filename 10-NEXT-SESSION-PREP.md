@@ -16,7 +16,15 @@
 
 **What to reveal.** Something damaged is still holding existence together. Something vastly powerful notices them, changes a memory and asks questions. Let the players name it if they want. Keep “the Intelligence” internal. Hold back the name and origin of the Concordance, Acererak, the ultimate cause, the precise nature of the fight and any verdict on friend or foe.
 
-**Later preparation.** Once gameplay is settled, plan the live support and assets separately. Have Greenest and a neutral cave available. The early choice leaves the wreck and reunion of the brothers as time to prepare a personalized closing image, with a fallback ready. Use all required portrait references. No assets, transcript integration or live setup are implied by this save. Detailed rolls, encounter numbers and failure consequences are still under discussion.
+### Table plan and release cues — December 26, 2026
+
+[Session 21 kit and Roll20 layout](output/session21/README.md) • [Five editable event sheets](output/session21/DM/Session21-Table.docx) • [Recap transcript](output/session21/Show/01-Previously.txt). Six illustrated films, matching sound and captions, the offline player and 15 Roll20 pages are prepared. Use the later clips only when play fits. Give the players their own voices. No live transcript connection is assumed.
+
+* **Opening.** Run the recap as everyone settles. In *The Five*, Lennithon destroys a keep-sized rock with lightning before bowing to the wizard. Stop at the offered hand for Andy. Let the party test the wizard’s control, then ask a player to freeze a detail in camp. Wait for a response to the moving kobold before *The Intrusion*.
+* **Stakes.** Start with three flames. One can be lost at each of the floor, tunnel and wreck. Each remaining flame buys an answer the wizard knows, a message or a preserved clue. Zero still allows passage. Wounds, spent resources and death are real. Use normal death saves. Lennithon could restore someone later, with no guarantee.
+* **Three memories.** Follow Andy’s lead and keep his exact detail for the finale. On the wreck, rescue the echoes for three rounds. Reveal the two GM-layer shades in round two. Recall Minn’s “He came home” before *The Brothers*. See the [table notes](output/session21/README.md#running-the-five-events) for rolls, failure costs and timing.
+* **The offer is real.** Explain the [coexistence rule](01-CURRENT-CANON.md) before a decision, without naming the power. At home, Mek died and Minn still grieves. In the other reality Mek lives whether they stay or leave. Choosing it transfers their actual bodies and carried gear to its corresponding lair. Counterparts remain. The original Lennithon, Wayfarer and guards stay behind. Confirm custody, especially the plate and crystal. Ask what makes this world worth fighting for if every outcome exists somewhere.
+* **Close only after agreement.** Allow another proposal. If divided, stop at the open door. No roll, vote or clip chooses for them. Repeat Andy’s detail live before *The Door*, which ends on black. Use the Circle only for a fitting original-world return. Resolve casualties and record destination, time, companions, gear, wounds and first actions. Surviving PCs reach level 3 together after the ordeal, with no automatic rest. No session outcome is recorded here.
 
 ## Return from the break — December 26, 2026
 

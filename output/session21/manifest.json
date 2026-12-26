@@ -1,0 +1,607 @@
+{
+  "zip_sha256": "0166d820f103f7489aa3caf763cfeaa18b601742c703cfa824132db31e6987ab",
+  "parts": {
+    "Show/01-Previously.mp4.part1": "dd85592e7ca954417a3ca8f409354cf10c613ef9b0dfffc955e8e018dadb61f6",
+    "Show/01-Previously.mp4.part2": "3adbdd450fc7473c914405ddc2d8db2495acf81f811ba632dd8b8cedf10843f4"
+  },
+  "files": {
+    "Session21-Readme.txt": {
+      "sha256": "15d88a3975fcfecb11bb23490e994dc09cdf00fb9fe870ef8ebe3c51269f8364",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        57,
+        10
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "DM/Session21-Table.docx": {
+      "sha256": "4a3b6365861747d6004cddfbbecf4a67766db2edfe2df4fe2047662b189e7eb4",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        56,
+        26
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/01-Previously.mp3": {
+      "sha256": "7800eaef7ac8df275b43a5deeed7645fc72afda73fd832cd05cf5158846e610d",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        42,
+        8
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/01-Previously.mp4": {
+      "sha256": "e3103364ea1db126086ebe6ba4b20087f8bd30c2ec248dd2d13d2b9ac5d78044",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        56,
+        10
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/01-Previously.srt": {
+      "sha256": "16d26b878f22a2f64c33ea66598ae64bdcb06e371b102b1735fa19a169b490b4",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        42,
+        8
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/01-Previously.txt": {
+      "sha256": "d65c15e759d3e2c3766960375a2d197db894e366b6ab58298c152661c2ca34b8",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        42,
+        8
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/02-The-Five.mp3": {
+      "sha256": "32baaf5cb73aa2ba59cb64db58544182bf62b443d77845534e6007179d64ad01",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/02-The-Five.mp4": {
+      "sha256": "c35066f5392e44007c3fc159dc93f9565b4ff321b3c0c067021b4dd3382a399d",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/02-The-Five.srt": {
+      "sha256": "a381877f48cbeb144f579c1bb5430d38a9252f1919611716b17963c8497d95fa",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/02-The-Five.txt": {
+      "sha256": "cf50d79459841934edd658c167ba751364a9e185ee02c1e5720409d64580c9fa",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/03-The-Intrusion.mp3": {
+      "sha256": "35a067d4f77c2494fe3b20bbc46d5ec1759c123bde61ccf0162c4146ba2b38c5",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        24
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/03-The-Intrusion.mp4": {
+      "sha256": "3106b89e1baeafbef7d01fee992a785c5a1fc2e2036e49376cfbdeab3af0adeb",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        48,
+        44
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/03-The-Intrusion.srt": {
+      "sha256": "a69e700d7303cb8492719eb01110bd9f9414c014b3127bdc27b085720d3c6a85",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        24
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/03-The-Intrusion.txt": {
+      "sha256": "ddd8322014b92b88d438e020d0377ba751999dd05afde16eb3e7709541a4cbfd",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        24
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.mp3": {
+      "sha256": "c46fdfec9a4372ac9e445fa7251cf2cd555e462eab69f597e1947ab7fe3b2b0c",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        28
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.mp4": {
+      "sha256": "423db2f6bfdb31d533f60b5ef12f0112c4879fc3afca3ab6297ec4b41ef9a9ec",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        49,
+        6
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.srt": {
+      "sha256": "4d746b330b8769381d32dc7c41b64c43f8d33c353885072c376f1e405cf02392",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        28
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/04-The-Wreck.txt": {
+      "sha256": "891e155de1f33e98710c20b64962ebf16ebed4a30416872fd65d6535b7b0a35c",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        28
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/05-The-Brothers.mp3": {
+      "sha256": "9e0ee61ee6cfb526c069f1cb7b67053ca19a3c5bb4230ccc2c21635fc2857eec",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/05-The-Brothers.mp4": {
+      "sha256": "2c01a1c57e10ac3f120c74022dcc7bcc1f72a0615f1730e9adb0dc1eecfb71c7",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        49,
+        20
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/05-The-Brothers.srt": {
+      "sha256": "36b07d64672006f14efc8ce602ad7322dca711ad55ec25746d8300df26ec1af9",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/05-The-Brothers.txt": {
+      "sha256": "71f92cd0c3eceed09b7fbbb59acadb3d0b2f5e5b286dccdefec32f16ee35d561",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        43,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/06-The-Door.mp3": {
+      "sha256": "42e8b3f8d7a998e2cc384b7cf2f9d0d53ea4c79092417bae9efe6785af0d1c7a",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        42,
+        36
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/06-The-Door.mp4": {
+      "sha256": "26e2c98b40b8db77317aa1880346a2e934071a79716db5d5d2fe87f7c9a7ff0a",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        49,
+        48
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/06-The-Door.srt": {
+      "sha256": "a5010d55d6b79bcbdef2264b082a41e53881e41238ca182551d52dc93411322a",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        42,
+        36
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/06-The-Door.txt": {
+      "sha256": "704fbbe6d377b68a72415a17c73be01dd0cc43f98175826edbfc00147ae564cf",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        42,
+        36
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/00-Crossing.png": {
+      "sha256": "da7b55c8c6f2074449456956ba11dcf0ea065ef5a904f734c08f1efe74c80361",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/01-Bow.png": {
+      "sha256": "1ad75e56f5d8b5ed2c6b803147953a92491074d94ead6932b41d04162e6adf68",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/01-Storm.png": {
+      "sha256": "3bdd5f04d920fee9261a5e5e3c772498981952869b50765fba65059d08ed48da",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/02-Camp.png": {
+      "sha256": "5792cc5d0ec27942e8b0780775356ee90d51987c83ca41efff43617183364e35",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/02-Observatory.png": {
+      "sha256": "d96efed7cbd3aac8dbcb9eae5870d3a92f578f27969c0b9b60e7267e7fe4cafd",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/03-Greenest.png": {
+      "sha256": "0eb0cceda50d8ce8f41691662231179385cf9380d9fb1b5d891a4b5f276b478d",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/04-Tunnel.png": {
+      "sha256": "f23e2e4fa971046f001a4b5b92daefa6b1f6ecc576ce68c4203d5a5110d4eaad",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/05-Song.png": {
+      "sha256": "28de4a796bcf2ef1391ccbb490d2264e815aae7b882cfeb9d75604923ae67dfb",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/05-Wreck.png": {
+      "sha256": "0af95191d2e4307297e6a1bce09d08a59d1ec637dbe6f98672e735bf8ac58907",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/06-Brothers.png": {
+      "sha256": "3553ccfbcf5e1ae5178ff0381ecbb095e56f2f50fc6cd6e02b143fb94c50f33f",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/07-Threshold.png": {
+      "sha256": "0ab0bb50f7437a56201f26c47916946cc3de0f98616e337e65701d3a2100e980",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/08-Circle.png": {
+      "sha256": "7d5d88316564d0d8183276264fdf441fdc3126a00822a2bd28ce173d2dd9c4cf",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/arrow.png": {
+      "sha256": "5a00dd15307673deda6cd82e059f0fe1c46ec66495494841a21b022376192a44",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/deck.png": {
+      "sha256": "30a710a7e834eb74c49891526673fcce45e1b145aa67bd7ccc57033c581594fc",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/Hand.png": {
+      "sha256": "4557d787e142ee36964daa7327369c49ab3700c3bd15b2e3eb2f89155243f741",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/lock.png": {
+      "sha256": "9f4c3e312acc9700ced72e99c979b282e5a9d305e99a05f87d42f8ce270fb088",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/ocean.png": {
+      "sha256": "99857b31a405305d8a934e6e7bf3870ff8491a40cd1b01ab6880ebf4f33bfe5f",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/orders.png": {
+      "sha256": "a780607effd089408539c67587916636c7a15d9df3d3afde9dd48aa003017086",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Art/watcher.png": {
+      "sha256": "90018c0f157812ba7667ec0a19da669a0d5156f7e52a786191d89745733935f7",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    },
+    "Show/Start.html": {
+      "sha256": "0df05936dc7638f4f705d7e16fe8e0d91ad003c7f2dbb417b6def7a9accf4ac6",
+      "time": [
+        2026,
+        12,
+        26,
+        7,
+        47,
+        30
+      ],
+      "system": 0,
+      "attributes": 2176188416
+    }
+  }
+}
