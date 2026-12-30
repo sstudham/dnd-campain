@@ -1,5 +1,9 @@
 # Timeline
 
+## Session 21 — December 29, 2026
+
+Meditation → black bridge → linked pulse in remembered places → the Visitor moves through a frozen scene → wizard loses control → all of Floyd GoldSeeker’s crew escape in the vision → five echoes protected on the Compass Rose → question earned → Mek breathes at the rotunda → original world chosen 3–2 → Visitor answers → five awake in Lennithon’s cavern. [Full log](09-SESSION-LOG.md).
+
 ## Session 20 sequence — November 3, 2026
 
 Recovered party left Greenest → Severed Whisper scouted north → outer fire cavern investigated → Brother Kai solved the shadow-key entrance → Wayfarer encountered in first hallway alcove, before guardian → guardian ambushed Severed Whisper → party fought and Throk killed it with Eldritch Blast down the throat → final arrow released cistern, quenched fire and closed entrance → body searched and decapitated → frail Wayfarer assisted deeper → Lennithon and four undead guards met → party chose conversation, showed objects and shared Stormwreck/mill/monastery accounts → dragon explained artifacts, One God distinction and unknown wider cause → Pat-Benatar's custodian-mark history clarified → all five agreed to meditation → Lennithon joined in human form, Wayfarer participated, guards watched → awareness crossed toward another reality while bodies remained seated in the lair.

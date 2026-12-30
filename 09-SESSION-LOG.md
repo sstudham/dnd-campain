@@ -1,5 +1,79 @@
 # Session Log
 
+## Session 21 — December 29, 2026 — The Day the Wizard Was Afraid
+
+The five returned to Lennithon’s cavern by a vote of **3–2 for their original world**. Mek remains dead here. Floyd GoldSeeker remembers watching his entire crew escape in Glittervein. He also remembers losing them. Both experiences came home with him.
+
+### The bridge and the three flames
+
+The meditation begun in Session 20 took the five away from the cushions and candlelight. Their bodies and equipment stayed under guard in the lair. On a black stone bridge, a river spilled off a mountain into the stars. Here Lennithon, the dragon who had stopped a guard with a claw, bowed to an old man. The four who knew the wizard had a very different measure of his power now. Floyd GoldSeeker was meeting him for the first time.
+
+Three flames marked their way back. The wizard could hold a moment still, pull it apart and put one memory beside another. He had brought them to places where he sensed something important. He needed them to notice what he had missed.
+
+### What had been there all along
+
+* **Clifftop Observatory.** Pat-Benatar picked out a shimmer along the floor just before Sparkrender died. The group remembered the lines they had seen while the crystal was seated and how those went dark when it came out. The vision gave them a second look at details they had missed the first time.
+* **Greenest and the mill.** Floyd recognized a common pulse. A nonhuman outline beside the gold line kept time with it. It seemed to be watching over the place. Nobody established what it was. Lennithon compared what they were seeing with the history and pulse visible in the pink crystal. The party pressed the wizard on whether something was monitoring events or controlling them. He tried to explain how much happened at once. Neither word translated cleanly.
+* **Dragon’s Rest and the One God gathering.** They revisited the kobolds and the settlement above the landing. In the field, hundreds of worshippers surrounded a large central altar. From inside the memory the party could see their earlier selves watching from across the ravine. They could examine the congregation, a golden ribbon and the prophet separately. Floyd’s examination showed the prophet redirecting a power he barely understood, like someone redirecting sunlight. The party wondered whether his certainty had allowed that power to overwhelm the worshippers’ own will. His intention and the source of the power remain open.
+
+### Something moved
+
+The wizard froze the scene. Sparks stopped in the air. A small kobold took another step. The wizard dismissed the scene entirely. The kobold stayed.
+
+For an instant the five could feel the cushions beneath them. Then they were on black stone again. The wizard looked down at his hand and tried a second time. Nothing happened.
+
+“Please stop hurting them.”
+
+The voice came through the kobold. The party immediately wanted to know who was being hurt. Contact with the wizard still brought a profound calm even as he lost control. The conflict passed beyond what the five could follow. The floor gave way. The wizard warned them they would have to find their own way back.
+
+### Glittervein — the last two through
+
+Floyd chose to save his crew. A beam had split beneath a slab. Only one shoulder could fit through the gap. There was a pick, a rope, a pulley, an iron bar and loose timber. The party found purchase in a crack, rigged the line and used leverage to move the rock. Severed Whisper handled the rigging. They could open a way out. The weight would come down again as soon as the people holding the line let go.
+
+That left a question the successful checks had not answered. Who would hold it for the last people through?
+
+Floyd asked for volunteers. His best friend stepped forward. So did the cook, someone Floyd had never given much credit. That changed in the moment the cook volunteered. The crew braced the opening with timber and kept the rope taut while the others passed. The last two had to trust the brace long enough to crawl through themselves.
+
+Floyd looked back. He saw his friend and the cook dive through. **Everyone made it.** The world shifted before the moment could become anything else. The rescue happened in the experience the five shared. The losses in Floyd’s home history stand.
+
+### The Compass Rose — five protected
+
+The harpy was already dead from Pat-Benatar’s breath. Brother Kai had fallen near the crow’s nest. Severed Whisper and Throk were charmed. This time the ship was going down early. Water came over the rail and three shadows moved toward five echoes on the wreck.
+
+The present party had to defend those echoes while the ship broke up. They lined up a breath attack through two targets, fired bolts and closed to melee. The defenders took psychic damage. One combatant exposed themself to get a shot over Pat-Benatar’s shoulder and finish the second shade. A missed mace swing turned into an off-hand strike that spun a shade into the path of a bolt. The last hit dealt exactly the seven points the final enemy had left.
+
+**All five echoes escaped without taking a single point of damage.** The party lost no flame for this encounter and earned one question about the Visitor. They considered identity, origin and whether it had a mortal body. They settled on “What is your purpose here?”
+
+### The rotunda — a choice of homes
+
+The last stirge fell. Minn knelt beside Mek. Everyone knew what Minn would ask. Before he could ask it, Mek drew breath and opened his eyes.
+
+The distinction mattered. They had seen Floyd’s crew get out. Now they were being offered the chance to go home to a world where Mek had lived. They asked what else would be different, what the cost would be and whether they had any right to make that choice. Nobody gave them a list of consequences.
+
+One argument was simple. Another person would be alive. Others argued that death belonged to life and that they knew too little about the world they would be choosing. Then someone asked why they had gone to the trouble of carrying a dead kobold all that way. The answer came back to the brother who cared about him.
+
+The final count was **three to return to the original timeline, two to go where Mek lived**. They chose where to return. Mek continues to live with Minn elsewhere. Here the party had carried his body home and kept its word. The vote did not kill him a second time.
+
+### The answer and the return
+
+“I am trying to understand you.”
+
+The Visitor had watched them risk their lives for others and then carry someone they could no longer save. It singled out Floyd. He had gotten every last person out and still returned to the world where he lost them. The Visitor had decisions to make. It was beginning to suspect there were things that mattered to them that it did not yet understand.
+
+The old man held the doorway as the light around him came apart. He looked back, counted to five and smiled.
+
+Candle wax. The weight of armor. The ache of wounds. The five opened their eyes in Lennithon’s cavern. The Wayfarer sat beside Lennithon in human form. Four guards stood watch. They remembered Minn’s words after the farewells. “He came home.”
+
+“If every outcome exists somewhere, what makes this one worth fighting for?”
+
+The table had argued about whether sacrifice is still personal gain if it serves something the character values. Someone suggested the answer might depend on whether these five became a team. After the closing film, one answer drew an echo around the table. **“Pals.”** That was the last word of the night, not a binding answer for every character.
+
+### Record and handoff
+
+Source record: December 29 session, Scott’s live corrections and the closing film heard at the table. Review points in elapsed time include the bridge at 13:19, intrusion at 50:17, mine at 1:36:55, rescue at 1:47:54, five safe at 2:06:26, vote at 2:17:20 and final exchange at 2:30:51. Individual ballots are unassigned. [Art, film, exact narration and production notes](output/session21/Played.md).
+
+Resume in the cavern before anyone responds or moves. No rest, level change, new item, custody transfer or resurrection was established. Reconcile psychic damage and expended abilities before using combat totals. The wizard’s fate remains unknown.
+
 ## Session 20 — November 3, 2026: The Shadow Door and Lennithon's Questions
 
 Saved at Scott's explicit “add it all to cannon” instruction after approving the session summary, live artwork and ElevenLabs dialogue. Sources: Otter “Session 20” read during play, Scott's live directions/corrections, generated narration actually played back, and his approved closing summary. Speaker labels are unidentified; normalize supported names, not unrelated jokes or cross-talk. Raw transcript and personal conversation stay private. [Approved live assets and exact voice scripts](output/session20/README.md).

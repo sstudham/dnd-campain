@@ -1,5 +1,9 @@
 # The Day the Wizard Was Afraid
 
+## Played December 29, 2026
+
+[Actual session and ending](../../09-SESSION-LOG.md) · [Live art, return film and voice script](Played.md). The December 26 material below records preparation.
+
 **Session 21 • December 26, 2026 • GM prep, unplayed.** [Actual ending](../../09-SESSION-LOG.md) · [Plan](../../10-NEXT-SESSION-PREP.md) · [Editable Word guide](DM/Session21-Table.docx) · [Playback keys](Session21-Readme.txt).
 
 ## ASUS private DM chat

@@ -1,5 +1,9 @@
 # Mysteries and Hooks
 
+## Session 21 — December 29, 2026
+
+The party knows the Visitor wants to understand them. What decisions require that understanding? Who was hurting whom? What became of the wizard after the fifth traveler passed? Is the watcher at the mill connected to the Visitor? The common pulse and redirected power do not establish that identity. “Pals” was one answer at the table to what makes this world worth fighting for. Leave room for each character’s answer.
+
 ## The awakening — December 26, 2026
 
 **DM answer.** The [Concordance](01-CURRENT-CANON.md) has learned enough to recognize its own unsustainable design and begun intervening. [Acererak](03-NPCS.md) seeks to become the Invariant. Earlier reservations about those premises record the limits of previous approvals. The party still lacks those answers.

@@ -1,5 +1,9 @@
 # Locations
 
+## Places revisited in Session 21 — December 29, 2026
+
+The bridge above the falling river, the altered Glittervein collapse and the early sinking of the Compass Rose belong to the meditation. At the One God gathering hundreds circled a central altar in grass. The party could see their earlier vantage across the ravine. The five woke where their bodies had remained in Lennithon’s lair.
+
 ## Lennithon's lair — visited Session 20, November 3, 2026
 
 Northern approach from Greenest leads into a vast outer cavern with a huge iron fire cauldron, suspended water cistern, release assembly/cable and drainage channels. The great fire appeared persistently maintained without an obvious fuel supply. A freestanding stone frame has no physical lock, but casts a shadow containing a keyhole on the eastern wall. Brother Kai used the nearby iron key's shadow to open the shadow passage. Neither party artifact was required.

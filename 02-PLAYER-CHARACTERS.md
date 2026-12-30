@@ -1,5 +1,11 @@
 # Player Characters and Party Reference
 
+## Session 21 — December 29, 2026
+
+Floyd GoldSeeker asked for volunteers in Glittervein. His best friend and the cook stayed to hold the way open. The cook earned Floyd’s respect. Floyd saw both get through. Preserve the rescue as a shared experience alongside the losses in his home world. Severed Whisper rigged the pulley. All five protected the echoes and returned together. The 3–2 decision is collective. Do not assign individual ballots from speaker labels.
+
+No new sheet snapshot. Preserve the dated figures below. The five took no damage **as echoes**. Present defenders did take psychic damage. Final physical HP, slots, breath uses and ammunition need reconciliation.
+
 ## Character questions for the awakened Concordance — December 26, 2026
 
 Scott approved these as recurring DM questions. Players own the answers and may redirect or decline them. These are not memories, beliefs, powers or resolved character arcs. Floyd GoldSeeker joined after the original monastery vision. All five joined the Session 20 meditation.

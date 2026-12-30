@@ -1,5 +1,11 @@
 # NPCs
 
+## Session 21 — December 29, 2026
+
+* **Visitor.** Spoke through a kobold who could move in a frozen scene. Asked someone to stop hurting “them.” Later cited the party’s care for Minn and Floyd GoldSeeker’s choice of home. It says it has decisions to make and is trying to understand them. The kobold form does not identify the speaker.
+* **Wizard.** Could no longer dismiss the intruder or return the five directly. Last seen holding the passage and counting all five through, smiling. His survival is unresolved.
+* **Mek and Minn.** The brothers have a life together elsewhere. In the world the party chose, Minn received Mek’s body and the promise was kept.
+
 ## Acererak and the awakened Concordance — DM only, December 26, 2026
 
 Acererak is the central antagonist of the approved [Concordance mythology](01-CURRENT-CANON.md). Among the first independent beings to recognize its awakening, he faces a mind that could make his hard-won intelligence, magic and immortality irrelevant. The prospect terrifies him. He cannot bear to be unnecessary.

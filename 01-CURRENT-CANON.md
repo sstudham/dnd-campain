@@ -1,5 +1,9 @@
 # Current Canon
 
+## After Session 21 — December 29, 2026
+
+All five woke in Lennithon’s cavern with the Wayfarer, human-form Lennithon and four guards. They chose their home reality 3–2. Mek died here and lives elsewhere. Floyd GoldSeeker saw his crew escape in the vision and returned to the history in which he lost them. The Visitor said it is trying to understand them before making decisions. Its identity was not revealed to the five. [Played account](09-SESSION-LOG.md).
+
 ## The awakening of the Concordance — DM canon, December 26, 2026
 
 Scott approved this foundation after Session 20. It supersedes earlier labels calling the Concordance and Acererak merely proposed. No character has learned these answers through this update. The [Session 20 ending](09-SESSION-LOG.md) stands.
@@ -12,7 +16,7 @@ Scott approved this foundation after Session 20. It supersedes earlier labels ca
 
 **Acererak** discovered the awakening and seeks to integrate himself into the Concordance, becoming the Invariant, the one inescapable law of existence. See [his motives](03-NPCS.md). His ambition and the Concordance's own agency are distinct. Neither his success nor the party's ultimate answer is fixed.
 
-**Other lives, other worlds (DM only).** Every possible outcome exists somewhere. The awakened Concordance can move people between realities. Travelers and their counterparts can coexist. Crossing does not erase anyone or revise the history of the world left behind. Mek died in the party’s world. Somewhere else he lived, and his life there does not depend on the party staying. The [Session 21 choice](10-NEXT-SESSION-PREP.md) remains unplayed. What makes this particular world worth fighting for is a question for the players.
+**Other lives, other worlds (DM only).** Every possible outcome exists somewhere. The awakened Concordance can move people between realities. Travelers and their counterparts can coexist. Crossing does not erase anyone or revise the history of the world left behind. Mek died in the party’s world. Somewhere else he lived, and his life there does not depend on the party staying. The [Session 21 vote](09-SESSION-LOG.md) returned the five to their original reality. What makes this particular world worth fighting for is a question for the players.
 
 **Continuity.** The monastery contact and the dragons still lack the cause. Frulam's Cult of the Dragon, the One God movement and Lennithon retain separate motives. The first worshiping stone's destination remains unknown. Stormwreck's rescue still mattered. Greenest's foundation damage still has its local cause. Shared patterns do not establish that every stone or structure has the same function or maker. See [open questions](07-MYSTERIES-AND-HOOKS.md) and [campaign direction](11-CAMPAIGN-STRUCTURE.md).
 

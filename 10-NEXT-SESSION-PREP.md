@@ -1,10 +1,18 @@
 # Next Session Prep
 
+## Session 22 starting point — after December 29, 2026
+
+[Session 21 played record](09-SESSION-LOG.md) · [Closing film and narration](output/session21/Played.md)
+
+Begin after the five open their eyes in Lennithon’s cavern. The Wayfarer, human-form Lennithon and four guards are present. The Visitor has answered. The vote is settled. Allow a response to the final question. The wizard’s condition is unknown.
+
+Carry forward level 2 and the last documented equipment and custody. No rest was declared. Check current HP, psychic damage, breath, slots, ammunition and remaining healing before combat. No equipment from the vision was awarded. The December 26 plan below is historical.
+
 ## Session 21 — The Day the Wizard Was Afraid (approved December 26, 2026)
 
 **[ASUS private DM handoff](output/session21/ASUS.md)** · [Get the complete offline kit](output/session21/Get-Session21.py) · [Approved film standard](MEDIA-STANDARD.md). Use Otter first if current. The older guest plan below was never played.
 
-**Scott’s approved 5E plan, still unplayed.** Start at the [Session 20 threshold](output/session20/07-Closing-Meditation-Threshold.txt). No guest sessions occurred. This replaces the earlier guest handoff and the old “Under the foundations” slot for this night. Keep Greenest available without requiring a return or perfect recall. The five home characters start at level 2. Their bodies and gear remain in Lennithon’s lair under guard. Preserve the resource and custody uncertainties below.
+**Scott’s approved 5E plan, archived after play.** Start at the [Session 20 threshold](output/session20/07-Closing-Meditation-Threshold.txt). No guest sessions occurred. This replaces the earlier guest handoff and the old “Under the foundations” slot for this night. Keep Greenest available without requiring a return or perfect recall. The five home characters start at level 2. Their bodies and gear remain in Lennithon’s lair under guard. Preserve the resource and custody uncertainties below.
 
 **Aim for about 110 minutes plus a ten-minute cushion.** Give the players a chance to remember through play. Show or describe the original moment before the vision changes it. Never test the players on old details. Choices in the vision cannot silently rewrite their past.
 

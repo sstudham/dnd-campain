@@ -1,5 +1,9 @@
 # Session 21 · ASUS private DM handoff
 
+## Completed December 29, 2026
+
+[Played account](../../09-SESSION-LOG.md) · [Live media](Played.md). The following handoff is historical.
+
 **The Day the Wizard Was Afraid · Unplayed as of December 26, 2026.** Scott approved the films and plan. Nothing after the Session 20 meditation has happened yet. This is a DM screen. Share only the selected player view. The repository is public, so keep live notes, raw transcript and unrelated conversation off GitHub.
 
 ## Start here on the laptop

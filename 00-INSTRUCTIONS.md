@@ -4,7 +4,7 @@ This is the source of truth for my D&D campaign.
 
 Scott set the [corrected Session 21 films](output/session21/production/README.md) as the minimum. Follow [MEDIA-STANDARD.md](MEDIA-STANDARD.md) for all campaign films. Script first, listen to the narration, then illustrate the action. No voiced PCs or repeated images across the set. Watch the actual exports with sound. Check every shot against the words and established references. No paid credits without Scott’s approval.
 
-For Session 21 start with the [private ASUS handoff](output/session21/ASUS.md). Use Otter first for this session if available and current. The general Tablekeeper procedure is a fallback. The films are optional cues. The last completed session is 20 as of this handoff. Later confirmed play takes precedence.
+Session 21 was completed December 29, 2026. Start with the [played record](09-SESSION-LOG.md), [return film and live artwork](output/session21/Played.md) and [Session 22 starting point](10-NEXT-SESSION-PREP.md). The Session 21 ASUS handoff is historical.
 
 ## Severed Whisper height and visual scale — October 27, 2026
 
